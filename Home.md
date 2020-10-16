@@ -1,5 +1,8 @@
-![prova](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/32866371.png)
+![very good|512x397,20%](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/32866371.png| width=100)
+![prova](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/32866371.png =25x25)
 # CYGNO WIKI main page
+
+![prova2](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno_logo_small.png) # CYGNO WIKI main page
 
 Links to the different Wiki pages for the different activities are listed in the table:
 
