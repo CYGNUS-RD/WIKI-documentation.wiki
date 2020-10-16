@@ -1,3 +1,4 @@
+![prova](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/32866371.png)
 # CYGNO WIKI main page
 
 Links to the different Wiki pages for the different activities are listed in the table:
