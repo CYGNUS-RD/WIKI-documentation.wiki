@@ -7,3 +7,4 @@ Links to the different Wiki pages for the different activities are listed in the
 | Analysis      | [Analysis](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Analysis) | xxx |
 | Simulation - SRIM      | [Simulation - SRIM](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Simulation-SRIM)      |   yyy |
 | Simulation - Digitization | [Simulation - Digitization](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Simulation-Digitization)      |    zzz |
+| Add other activities... | | | |
