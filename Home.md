@@ -5,10 +5,14 @@
 
 | Activity        | Wiki link | Main editor | Notes |
 | --------------- | --------- | -----------:| ----- |
+| Physics Case    |           | Elisabetta Baracchini | |
+| Detector General|           | Davide Pinci | |
+| Integration     |           | Giovanni Mazzitelli | |
+| Mechanics and Drawings |      | Sandro Tomassini | |
+| DAQ           |             | Andrea Messina | |
+| Slow Control + Gas |        | Francesco Renga | |
 | Analysis      | [Analysis](https://github.com/CYGNUS-RD/reconstruction/wiki) | [Emanuele Di Marco](https://github.com/emanueledimarco) |
-| Simulation - SRIM      | [Simulation - SRIM](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Simulation-SRIM)      |   yyy |
-| Simulation - Geant4      | [Simulation - Geant4](Simulation-Geant4)      |   yyy |
-| Simulation - Digitization | [Simulation - Digitization](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Simulation-Digitization)      |    zzz |
-| Add other activities... | | | |
+| Simulation (SRIM+Geant4+Garfield)  | [Simulation - SRIM](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Simulation-SRIM)      | Giulia D'Imperio |
+| Digitization | [Simulation - Digitization](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Simulation-Digitization)      |    Fabrizio Petrucci |
 
 </td></tr></table>
