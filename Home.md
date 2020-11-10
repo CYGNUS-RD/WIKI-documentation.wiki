@@ -5,7 +5,7 @@
 
 | Activity        | Wiki link | Main editor | Notes |
 | --------------- | --------- | -----------:| ----- |
-| Physics Case    |           | Elisabetta Baracchini | |
+| Physics Case    | [Physics Case](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Physics-Case)          | Elisabetta Baracchini | |
 | Detector General|           | Davide Pinci | |
 | Integration     |           | Giovanni Mazzitelli | |
 | Mechanics and Drawings |      | Sandro Tomassini | |
