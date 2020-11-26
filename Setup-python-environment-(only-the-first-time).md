@@ -1,3 +1,5 @@
+# PYTHON LIBRARIES
+
 While python 3.8 is installed centrally, the libraries that we use are not. 
 They should be installed with pip3.8 by all the users. They have to be installed in /nfs, even if the default puts them in the home (~/.local), but the home is under AFS, and the AFS token is not passed to the batch queues.
 In case one wants to use the batch system, it is needed to install them under NFS. 
