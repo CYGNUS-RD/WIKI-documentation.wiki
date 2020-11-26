@@ -1,3 +1,4 @@
+This is to setup the code from git (can be done in any computer, apart the batch system, which needs to be done at LNGS, so the login instructions below)
 
 `# login to cygno-login.lngs.infn.it (through VPN or linux.lngs.infn.it)`
 
@@ -28,3 +29,10 @@
 `# run the code:`
 
 `python3.8 reconstruction.py configFileNeutrons7030.txt -r <RUN_NUMBER> -j <N_CORES>`
+
+
+To submit jobs in batch:
+`python3.8 scripts/submit_batch.py $PWD "[3792-3796]" --outdir cosmics_1stset_261120 --dry-run`                                                                                                      
+
+`# remove --dry-run to submit for real (otherwise only the scripts are created and commands are printed)`
+
