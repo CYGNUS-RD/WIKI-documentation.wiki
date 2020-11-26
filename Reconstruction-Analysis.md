@@ -1,1 +1,1 @@
-* [How to setup the code and run the reconstruction]
+* [How to setup the code and run the reconstruction](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/1.setup_code)
