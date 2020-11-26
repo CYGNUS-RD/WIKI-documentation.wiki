@@ -1,1 +1,2 @@
-* [How to setup the code and run the reconstruction](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/1.setup_code)
+* [How to setup the python libraries at LNGS (prerequisite)](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/1.setup_code)
+* [How to login to LNGS, setup the reconstruction code](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/2.setup_reco)
