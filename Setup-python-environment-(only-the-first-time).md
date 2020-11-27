@@ -11,10 +11,26 @@ Then, only for the first time:
 
 `export PYTHONPATH=$PYTHONPATH:/nfs/cygno/users/$USER/local/lib/python3.8/site-packages/`
 
-`## do not use --local to install the libraries`
+Also ROOT environment variables are needed to install root_numpy:
 
-`pip3.8 install numpy scipy matplotlib=3.1.1 scikit-learn scikit-image mahotas`
+`source /nfs/cygno/software/root-v6-22-02-py38-install/bin/thisroot.sh`
+
+Do not use --local to install the libraries. "pathlib" is only needed to install root_numpy, but it breaks matplotlib. So black magic is to install it, then install root_numpy and finally uninstall it.
+
+`pip3.8 install numpy scipy matplotlib=3.1.1 scikit-learn scikit-image mahotas pathlib`
 
 `pip3.8 install root-numpy`
+
+`pip3.8 uninstall pathlib`
+
+To check the installed libraries, one can do `pip3.8 list`
+
+
+# NORMAL WORK
+At this point, to setup the environment to run the reconstruction after login, it is sufficient to source:
+
+`scripts/activate_cygno_lngs.sh`
+
+in the reconstruction repository.
 
 
