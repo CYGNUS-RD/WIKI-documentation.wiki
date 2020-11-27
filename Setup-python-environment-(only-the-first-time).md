@@ -29,7 +29,7 @@ To check the installed libraries, one can do `pip3.8 list`
 # NORMAL WORK
 At this point, to setup the environment to run the reconstruction after login, it is sufficient to source:
 
-`scripts/activate_cygno_lngs.sh`
+`source scripts/activate_cygno_lngs.sh`
 
 in the reconstruction repository.
 
