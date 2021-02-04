@@ -14,5 +14,5 @@
 | Analysis      | [Analysis](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Reconstruction-Analysis) | [Emanuele Di Marco](https://github.com/emanueledimarco) |
 | Simulation (SRIM+Geant4+Garfield)  | [Simulation](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Simulation:-SRIM---Geant4---Garfield)      | Giulia D'Imperio |
 | Digitization | [Digitization](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Digitization)      |    Fabrizio Petrucci |
-
+| PubComm | [PubComm](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/PubComm) | Giovanni Maccarrone |
 </td></tr></table>
