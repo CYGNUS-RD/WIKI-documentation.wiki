@@ -1,3 +1,3 @@
-send comments and request for this page to: giovanni.maccarrone@lnf.infn.it
+send comments and request for this page to: fabriziopetrucci74@gmail.com
 
-For more information about the experiment you can access: https://web.infn.it/cygnus/
+For more information about the experiment you can access: fabriziopetrucci74@gmail.com
