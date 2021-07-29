@@ -2,5 +2,5 @@
 Page maintained by: Giovanni Maccarrone
 
 ***
-Page under development
+GuideLines
 ***
