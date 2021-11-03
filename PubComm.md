@@ -20,6 +20,11 @@ Authorship
 ### Conference proceedings
 
 ### Names of the detectors / experiments
+1) the _CYGNO-phase0 prototype_ **(LIME)**
+2) the _CYGNO-phase1 demonstrator_ **(CYGNO_1)**
+3) the _CYGNO-phase2 experiment_ **(CYGNO_N)**
+
+Where N is the number of cubic meters or kilograms of gas.
 
 ### Acknowledgments sentences
 **INITIUM ERC acknowledgments:**
