@@ -2,15 +2,10 @@
 Page maintained by: Giovanni Maccarrone
 
 ### Contents
-  * [gino](#gino)
-  * [pino](#pino)
+## Contents
   * [Paper Submission Procedure](#Paper-Submission-Procedure)
-
-## gino
-gino
-
-## pino
-pino
+  * [Conference Participation](#Conference-Participation)
+  * [Conference Proceedings](#Conference-Proceedings)
 
 CYGNO PubComm: AUTHORSHIP and CONFERENCE COMMITTEE
 Committee
@@ -26,4 +21,4 @@ Authorship
 
 ## Acknowledgments sentences:
 
-Author list (Updated on 26/10/2021)
+## Author list (Updated on 26/10/2021)
