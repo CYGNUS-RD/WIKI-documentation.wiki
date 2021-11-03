@@ -4,3 +4,19 @@ Page maintained by: Giovanni Maccarrone
 ***
 GuideLines
 ***
+
+CYGNO PubComm: AUTHORSHIP and CONFERENCE COMMITTEE
+Committee
+Authorship
+
+Paper Submit Procedure
+
+Conference Participation
+
+Conference proceedings
+
+Names of the detectors / experiments
+
+Acknowledgments sentences:
+
+Author list (Updated on 26/10/2021)
