@@ -1,7 +1,7 @@
 # Publication Committee <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon"> 
 Page maintained by: Giovanni Maccarrone
 
-# Contents
+* # Contents
   * [Paper Submission Procedure](#Paper-Submission-Procedure)
   * [Conference Participation](#Conference-Participation)
   * [Conference Proceedings](#Conference-Proceedings)
