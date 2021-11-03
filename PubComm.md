@@ -2,6 +2,7 @@
 Page maintained by: Giovanni Maccarrone
 
 # Contents
+  * [The Committee](#The-Publication-Committee)
   * [Paper Submission Procedure](#Paper-Submission-Procedure)
   * [Conference Participation](#Conference-Participation)
   * [Conference Proceedings](#Conference-Proceedings)
@@ -9,8 +10,14 @@ Page maintained by: Giovanni Maccarrone
   * [Acknowledgments sentences](#Acknowledgments-sentences)
   * [Author list](#Author-list)
 
-CYGNO PubComm: AUTHORSHIP and CONFERENCE COMMITTEE
-Committee
+## CYGNO PubComm: AUTHORSHIP and CONFERENCE COMMITTEE
+## **The Publication Committee**
+**Mission:** Control and optimize the paper publication process. Define speakers for Conferences and control contribution for proceedings.
+**Composition:** The Authorship and Conference Committee, PubComm, (PC) is formed by four members plus two members ex-officio.
+Every two years two new members are elected by the Responsabili Locali (RL) and remain in charge for two years. Each member can stay in the committee for four years maximum. Every two years a new chair is nominated by the committee members. Next election is scheduled for September 2022 for the two old members only.
+**Current members:** Giovanni Maccarrone (chair), Fernando Amaro, Emanuele Di Marco, Fabrizio Petrucci
+Ex-officio as Spokepersons : Elisabetta Baracchini, Davide Pinci
+
 Authorship
 
 ## Paper Submission Procedure
@@ -21,8 +28,8 @@ Authorship
 
 ## Names of the detectors / experiments
 1. the _CYGNO-phase0 prototype_ **(LIME)**
-2. 2) the _CYGNO-phase1 demonstrator_ **(CYGNO_1)**
-3. 3) the _CYGNO-phase2 experiment_ **(CYGNO_N)**
+2. the _CYGNO-phase1 demonstrator_ **(CYGNO_1)**
+3. the _CYGNO-phase2 experiment_ **(CYGNO_N)**
 
 Where N is the number of cubic meters or kilograms of gas.
 
