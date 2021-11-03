@@ -3,7 +3,8 @@ Page maintained by: Fabrizio Petrucci
 
 ***
 
- * [Montecarlo simulation of the digitization process in CYGNO]()
+# Contents
+ * [Montecarlo simulation of the digitization process in CYGNO](#montecarlo-simulation-of-the-digitization-process-in-cygno)
 
 ***
 
