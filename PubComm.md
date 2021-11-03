@@ -6,6 +6,7 @@ GuideLines
 ***
 
 - [Publication Committee <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon">](#publication-committee--img-src--https---githubcom-cygnus-rd-wiki-documentation-blob-main-cygnopng--align--right--width--200--alt--project-icon--)
+### Contents
   * [gino](#gino)
   * [pino](#pino)
 
