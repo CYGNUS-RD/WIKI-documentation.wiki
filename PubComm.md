@@ -15,13 +15,13 @@ CYGNO PubComm: AUTHORSHIP and CONFERENCE COMMITTEE
 Committee
 Authorship
 
-Paper Submission Procedure
+# Paper Submission Procedure
 
-Conference Participation
+# Conference Participation
 
-Conference proceedings
+# Conference proceedings
 
-Names of the detectors / experiments
+# Names of the detectors / experiments
 
 Acknowledgments sentences:
 
