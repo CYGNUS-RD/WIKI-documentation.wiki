@@ -4,7 +4,7 @@ Page maintained by: Giovanni Maccarrone
 ### Contents
   * [gino](#gino)
   * [pino](#pino)
-  * [Paper Submission Procedure](#Paper Submission Procedure)
+  * [Paper Submission Procedure](#Paper-Submission-Procedure)
 
 ## gino
 gino
