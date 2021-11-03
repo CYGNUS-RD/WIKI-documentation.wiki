@@ -22,7 +22,8 @@ Authorship
 ### Names of the detectors / experiments
 
 ### Acknowledgments sentences
-####INITIUM ERC acknowledgments:
+`**INITIUM ERC acknowledgments:**`
+**INITIUM ERC acknowledgments:**
 “This project has received fundings under the European Union’s Horizon 2020 research and innovation programme from the European Research Council (ERC) grant agreement No 818744”
 
 PRIN acknowledgments:
