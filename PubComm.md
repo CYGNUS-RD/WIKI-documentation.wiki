@@ -1,7 +1,7 @@
 # Publication Committee <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon"> 
 Page maintained by: Giovanni Maccarrone
 
-## Contents
+# Contents
   * [Paper Submission Procedure](#Paper-Submission-Procedure)
   * [Conference Participation](#Conference-Participation)
   * [Conference Proceedings](#Conference-Proceedings)
@@ -13,20 +13,20 @@ CYGNO PubComm: AUTHORSHIP and CONFERENCE COMMITTEE
 Committee
 Authorship
 
-### Paper Submission Procedure
+## Paper Submission Procedure
 
-### Conference Participation
+## Conference Participation
 
-### Conference proceedings
+## Conference proceedings
 
-### Names of the detectors / experiments
+## Names of the detectors / experiments
 1) the _CYGNO-phase0 prototype_ **(LIME)**
 2) the _CYGNO-phase1 demonstrator_ **(CYGNO_1)**
 3) the _CYGNO-phase2 experiment_ **(CYGNO_N)**
 
 Where N is the number of cubic meters or kilograms of gas.
 
-### Acknowledgments sentences
+## Acknowledgments sentences
 **INITIUM ERC acknowledgments:**
 `“This project has received fundings under the European Union’s Horizon 2020 research and innovation programme from the European Research Council (ERC) grant agreement No 818744”`
 
