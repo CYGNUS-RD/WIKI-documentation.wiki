@@ -5,7 +5,7 @@ Page maintained by: Giovanni Maccarrone
 GuideLines
 ***
 
-<br /><span><span><span><span>%TOC%</span></span></span></span>
+[[_TOC_]]
 
 CYGNO PubComm: AUTHORSHIP and CONFERENCE COMMITTEE
 Committee
