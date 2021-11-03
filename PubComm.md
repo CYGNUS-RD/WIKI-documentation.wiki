@@ -5,11 +5,13 @@ Page maintained by: Giovanni Maccarrone
 GuideLines
 ***
 
+<br /><span><span><span><span>%TOC%</span></span></span></span>
+
 CYGNO PubComm: AUTHORSHIP and CONFERENCE COMMITTEE
 Committee
 Authorship
 
-Paper Submit Procedure
+Paper Submission Procedure
 
 Conference Participation
 
