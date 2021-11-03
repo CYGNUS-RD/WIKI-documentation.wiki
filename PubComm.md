@@ -4,6 +4,7 @@ Page maintained by: Giovanni Maccarrone
 ### Contents
   * [gino](#gino)
   * [pino](#pino)
+  * [Paper Submission Procedure](#Paper Submission Procedure)
 
 ## gino
 gino
@@ -15,14 +16,14 @@ CYGNO PubComm: AUTHORSHIP and CONFERENCE COMMITTEE
 Committee
 Authorship
 
-# Paper Submission Procedure
+## Paper Submission Procedure
 
-# Conference Participation
+## Conference Participation
 
-# Conference proceedings
+## Conference proceedings
 
-# Names of the detectors / experiments
+### Names of the detectors / experiments
 
-Acknowledgments sentences:
+## Acknowledgments sentences:
 
 Author list (Updated on 26/10/2021)
