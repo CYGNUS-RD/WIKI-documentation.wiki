@@ -5,7 +5,7 @@ Page maintained by: Fabrizio Petrucci
 
 # Contents
  * [How to run the digitization](https://github.com/CYGNUS-RD/digitization#readme)
- * [Montecarlo simulation of the digitization process in CYGNO](#montecarlo-simulation-of-the-digitization-process-in-cygno)
+ * [Montecarlo simulation of the digitization process in CYGNO](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_description.md)
 
 ***
 
