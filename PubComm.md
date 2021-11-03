@@ -1,7 +1,6 @@
-# Publication Committee <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon"> 
-Page maintained by: Giovanni Maccarrone
+***
 
-# Contents
+# Contents <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon">
   * [The Committee](#The-Publication-Committee)
   * [Authorship](#Authorship)
   * [Paper Submission Procedure](#Paper-Submission-Procedure)
@@ -10,6 +9,8 @@ Page maintained by: Giovanni Maccarrone
   * [Names of the detectors/experiments](#names-of-the-detectors--experiments)
   * [Acknowledgments sentences](#Acknowledgments-sentences)
   * [Author list](#Author-list)
+
+***
 
 ## The Publication Committee
 **Mission:** Control and optimize the paper publication process. Define speakers for Conferences and control contribution for proceedings.
