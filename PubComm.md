@@ -11,8 +11,7 @@ Page maintained by: Giovanni Maccarrone
   * [Acknowledgments sentences](#Acknowledgments-sentences)
   * [Author list](#Author-list)
 
-## CYGNO PubComm: AUTHORSHIP and CONFERENCE COMMITTEE
-## **The Publication Committee**
+## The Publication Committee
 **Mission:** Control and optimize the paper publication process. Define speakers for Conferences and control contribution for proceedings.
 
 **Composition:** The Authorship and Conference Committee, PubComm, (PC) is formed by four members plus two members ex-officio.
@@ -22,6 +21,13 @@ Every two years two new members are elected by the Responsabili Locali (RL) and 
 Ex-officio as Spokepersons : Elisabetta Baracchini, Davide Pinci
 
 ## Authorship
+**CYGNO endorses maximal access to authorship, with particular attention to early career collaborators.**
+ 
+Every six months (March-September), each RL propose an update to the Authors List local members. Author List is then approved by the Responsabile Nazionale (RN) and all RL.
+ 
+Each Author must have a >=20% FTE in CYGNO or INITIUM.
+Undergraduate students can sign the papers which contain results from the students' thesis.
+Newcomers PhD students can sign papers after one year since the beginning of PhD course.
 
 ## Paper Submission Procedure
 
