@@ -5,6 +5,13 @@ Page maintained by: Giovanni Maccarrone
 GuideLines
 ***
 
+- [Publication Committee <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon">](#publication-committee--img-src--https---githubcom-cygnus-rd-wiki-documentation-blob-main-cygnopng--align--right--width--200--alt--project-icon--)
+  * [gino](#gino)
+  * [pino](#pino)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
+
 [TOC]
 ## gino
 gino
