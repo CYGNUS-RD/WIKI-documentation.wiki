@@ -6,7 +6,8 @@ GuideLines
 ***
 
 [[_TOC_]]
-
+## gino
+## pino
 CYGNO PubComm: AUTHORSHIP and CONFERENCE COMMITTEE
 Committee
 Authorship
