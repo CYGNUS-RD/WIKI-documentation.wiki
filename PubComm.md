@@ -5,7 +5,7 @@ Page maintained by: Giovanni Maccarrone
 GuideLines
 ***
 
-[[_TOC_]]
+[TOC]
 ## gino
 gino
 
