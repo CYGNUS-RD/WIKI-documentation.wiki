@@ -48,7 +48,7 @@ Where N is the number of cubic meters or kilograms of gas.
 > “This project has received fundings under the European Union’s Horizon 2020 research and innovation programme from the European Research Council (ERC) grant agreement No 818744”
 
 * **PRIN acknowledgments:**
-> “This project is supported by the Italian Ministry of Education, University and Research through the project PRIN: PROGETTI DI RICERCA DI RILEVANTE INTERESSE NAZIONALE “Zero Radioactivity in Future experiment” (Prot. 2017T54J9J)”
+> “This project is supported by the Italian Ministry of Education, University and Research through the project PRIN: Progetti di Ricerca di Rilevante Interesse Nazionale “Zero Radioactivity in Future experiment” (Prot. 2017T54J9J)”
 
 * **INFN acknowledgements:**
 > “We want to thank General Services and Mechanical Workshops of Laboratori Nazionali di Frascati (LNF) and Laboratori Nazionali del Gran Sasso (LNGS) for their precious work and L. Leonzi (LNGS) for technical support.”
