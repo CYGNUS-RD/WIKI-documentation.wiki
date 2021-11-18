@@ -58,9 +58,9 @@ https://airtable.com/shr2gZmIDJ41C7tCR
 If more people ask to present an abstract at the same conference the PC will make a choice or try to see if there are chances to present more than one abstracts or try to merge the two abstracts in one wider.
  
 The PC fixed a set of criteria to make a choice if needed:
-•   	Larger contribution in the person career (a talk can be important for young people CV)
-•   	Experience vs. conference importance (more skilled people for more important conference)
-•   	Number of contribution done in the last years (using the table as reference)
+* Larger contribution in the person career (a talk can be important for young people CV)
+* Experience vs. conference importance (more skilled people for more important conference)
+* Number of contribution done in the last years (using the table as reference)
  
 Rehearsal is mandatory for every member that is giving a talk about Cygno activities for the first time, no matter age or experience.
 In general give a rehearsal is always a good practice and it is always welcome.
