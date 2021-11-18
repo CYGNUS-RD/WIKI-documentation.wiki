@@ -32,9 +32,51 @@ Newcomers PhD students can sign papers after one year since the beginning of PhD
 
 ## Paper Submission Procedure
 
+A revision process is prepared for any article with >=1 reviewers appointed by the PC among collaboration members. This first stage should take about one week.
+ 
+After this first stage the reviewed paper is free to circulate in the whole collaboration for further review. This second stage should take about one more week.
+ 
+Longer review time should be needed for some special papers.
+
+At the end of the second stage the paper is ready for publication and must be submitted in an Open Access repository and, at the same time, sent to a Journal decided by Corresponding Author(s) according with RN and the PC.
+ 
+After journal review paper is ready for publication, the Open Access version must be updated.
+ 
+Papers are recorded on this table:
+https://airtable.com/shrzOTHNqWQ6tARSi/tbl3ESqx7hsxsv9EQ/viwxnTfCi1tZR5xRa?blocks=hide
+ 
+
 ## Conference Participation
 
+**CYGNO endorses transparency and fairness in the choice of speakers.**
+ 
+Abstract are written and proposed by collaboration members. When a member propose an abstract he/she must be available to give any possible contribution at the conference and is indicated as speaker when PC accept the abstract giving green light.
+ 
+Conference contributions are recorded on this table:
+https://airtable.com/shr2gZmIDJ41C7tCR
+ 
+If more people ask to present an abstract at the same conference the PC will make a choice or try to see if there are chances to present more than one abstracts or try to merge the two abstracts in one wider.
+ 
+The PC fixed a set of criteria to make a choice if needed:
+•   	Larger contribution in the person career (a talk can be important for young people CV)
+•   	Experience vs. conference importance (more skilled people for more important conference)
+•   	Number of contribution done in the last years (using the table as reference)
+ 
+Rehearsal is mandatory for every member that is giving a talk about Cygno activities for the first time, no matter age or experience.
+In general give a rehearsal is always a good practice and it is always welcome.
+ 
+Slides or poster must be circulated to the entire collaboration few days in advance the talk, at least at 90% of completion!
+Rehearsal must be done at least two days before the talk.
+ 
+Color choice on plots must follow guidelines for colorblindness that are described in:
+https://webaim.org/articles/visual/colorblind
+
+
 ## Conference proceedings
+
+Proceedings writing is a good practice but we do not want consider it mandatory, of course the speaker must have a good reasons for this and the final decision will be taken inside the PC.
+In the normal case proceedings must be circulated inside the collaboration about 10 days before the deadline and all comments and suggestions must arrive to the speaker in 7 days, leaving 3 days to complete the work.
+
 
 ## Names of the detectors / experiments
 1. the _CYGNO-phase0 prototype_ **(LIME)**
