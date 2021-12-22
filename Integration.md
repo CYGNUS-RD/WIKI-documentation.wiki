@@ -3,7 +3,7 @@ Page maintained by: Giovanni Mazzitelli
 
 ***
 * [Weekly Tue. 9.00 am Meeting](https://meet.google.com/fqs-ymab-aiu)
-* [Presentation](https://agenda.infn.it/category/1149/)
+* [Presentations](https://agenda.infn.it/category/1149/)
 * [latest update](https://indico.gssi.it/event/334/contributions/892/attachments/424/656/It_could_work.pdf)
 
 **LIME**
