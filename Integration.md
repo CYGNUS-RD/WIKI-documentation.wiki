@@ -14,5 +14,6 @@ Page maintained by: Giovanni Mazzitelli
 OTHER
 * [CADs](https://drive.google.com/drive/folders/1xCtSEFKBIeHuD0Zd3aNd9_SKJKzjL0X_?usp=sharing)
 * [CYGNO Gantt](https://docs.google.com/spreadsheets/d/1hoM_vY4y_PAfyZEkFKgW1qouPJ2JDfJ78x_eBrTiJhw/edit?usp=sharing)
+* [WBC](https://docs.google.com/spreadsheets/d/1ldVnZN-t4iXgnNmQ8otjlN_2WeyrBTSeeFI_IVX8w14/edit?usp=sharing)
 
 ***
