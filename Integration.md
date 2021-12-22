@@ -2,5 +2,7 @@
 Page maintained by: Giovanni Mazzitelli
 
 ***
-Page under development
+* [Weekly Tue. 9.00 am Meeting](meet.google.com/fqs-ymab-aiu)
+* [Presentation](https://agenda.infn.it/category/1149/)
+
 ***
