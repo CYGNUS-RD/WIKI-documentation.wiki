@@ -20,5 +20,5 @@ OTHER
 
 GUEST ACCESS
 
-* LNGS [https://www.lngs.infn.it/en/acces-rules](https://www.lngs.infn.it/en/acces-rules/)
+* LNGS [https://www.lngs.infn.it/en/acces-rules/](https://www.lngs.infn.it/en/acces-rules/)
 * LNF [http://dr.lnf.infn.it/dr-users/external-users/](http://dr.lnf.infn.it/dr-users/external-users/)
