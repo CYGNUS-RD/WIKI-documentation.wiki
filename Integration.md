@@ -18,6 +18,7 @@ Page maintained by: Giovanni Mazzitelli
 
 **Middle Ware**
 * repository [https://github.com/gmazzitelli/cygno_repo/](https://github.com/gmazzitelli/cygno_repo/)
+* storage worker ([HoKaWo](https://github.com/gmazzitelli/cygno_repo/blob/main/HoKaWo.md))
 
 **TOOLS**
 
