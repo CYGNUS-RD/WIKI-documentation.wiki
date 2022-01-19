@@ -17,3 +17,6 @@ OTHER
 * [WBC](https://docs.google.com/spreadsheets/d/1ldVnZN-t4iXgnNmQ8otjlN_2WeyrBTSeeFI_IVX8w14/edit?usp=sharing)
 
 ***
+
+* accesso ai LNGS https://www.lngs.infn.it/it/regole-di-accesso
+* accesso ai LNF http://dr.lnf.infn.it/dr-users/external-users/
