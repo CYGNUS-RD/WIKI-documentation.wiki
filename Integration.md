@@ -22,8 +22,6 @@ Page maintained by: Giovanni Mazzitelli
 
 **TOOLS**
 
-
-
-* Access to [Computing infrastructure](https://github.com/gmazzitelli/cygno_repo/blob/main/infrastructure.md)
+* Access to CYGNO [Computing Infrastructures](https://github.com/gmazzitelli/cygno_repo/blob/main/infrastructure.md)
 * GUEST ACCESS LNGS [https://www.lngs.infn.it/en/acces-rules/](https://www.lngs.infn.it/en/acces-rules/)
 * GUEST ACCESS LNF [http://dr.lnf.infn.it/dr-users/external-users/](http://dr.lnf.infn.it/dr-users/external-users/)
