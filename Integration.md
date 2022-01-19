@@ -18,5 +18,7 @@ OTHER
 
 ***
 
-* accesso ai LNGS https://www.lngs.infn.it/it/regole-di-accesso
-* accesso ai LNF http://dr.lnf.infn.it/dr-users/external-users/
+GUEST ACCESS
+
+* LNGS [https://www.lngs.infn.it/it/regole-di-accesso/](https://www.lngs.infn.it/it/regole-di-accesso/)
+* LNF [http://dr.lnf.infn.it/dr-users/external-users/](http://dr.lnf.infn.it/dr-users/external-users/)
