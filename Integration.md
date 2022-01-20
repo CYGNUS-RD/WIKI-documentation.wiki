@@ -20,7 +20,7 @@ Page maintained by: Giovanni Mazzitelli
 * repository [https://github.com/gmazzitelli/cygno_repo/](https://github.com/gmazzitelli/cygno_repo/)
 * storage worker ([HoKaWo](https://github.com/gmazzitelli/cygno_repo/blob/main/HoKaWo.md))
 
-**TOOLS**
+**GENEARAL**
 
 * Access to CYGNO [Computing Infrastructures](https://github.com/gmazzitelli/cygno_repo/blob/main/infrastructure.md)
 * GUEST ACCESS LNGS [https://www.lngs.infn.it/en/acces-rules/](https://www.lngs.infn.it/en/acces-rules/)
