@@ -15,6 +15,8 @@ Page maintained by: Davide Pinci
 ** Characteristics:
 * Field Cage: elliptical surface 200 x 240 mm<sup>2</sup> - length = 200 mm
 * GEM: surface 200 x 240 mm<sup>2</sup> 50 &mu;m think - holes 50 &mu;m diametre, 140 &mu;m pitch
+* Camera: ORCA-Flash 4.0 2000 x 2000 pixels
+* Lens: Schneider Xenon with 25.6 mm focal length and 0.95 aperture;
 
 ** Results:
 
@@ -30,6 +32,8 @@ Page maintained by: Davide Pinci
 ** Characteristics:
 * Field Cage: squared surface 330 x 330 mm<sup>2</sup> - length = 500 mm
 * GEM: surface 330 x 330 mm<sup>2</sup> 50 &mu;m think - holes 50 &mu;m diametre, 140 &mu;m pitch
+* Camera: ORCA-Fusion, 2304 x 2304 pixels
+* Lens: Schneider Xenon with 25.6 mm focal length and 0.95 aperture;
 
 ** Results:
 
