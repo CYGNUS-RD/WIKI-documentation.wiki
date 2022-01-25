@@ -46,5 +46,5 @@ Page maintained by: Davide Pinci
 
 ** Plots:
 
-** Pictures:
+** Pictures and Drawings: [here](https://github.com/CYGNUS-RD/WIKI-documentation/tree/main/LIME_Figures) main material for slides can be found
  
