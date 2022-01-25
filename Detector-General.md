@@ -26,7 +26,8 @@ Page maintained by: Davide Pinci
 
 ** Plots:
 
-** Pictures:
+** ** Pictures and Drawings: [here](https://github.com/CYGNUS-RD/WIKI-documentation/tree/main/LEMON_Figures) main material for slides can be found
+
 
 ## LIME: the Long Imaging ModulE
 **History:** Detector designed in 2018 and realised in 2019
