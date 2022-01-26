@@ -29,6 +29,8 @@ Page maintained by: Davide Pinci
 * [Stability and detection performance of a GEM-based Optical Readout TPC with He/CF_4 gas mixtures](https://arxiv.org/pdf/2007.00608)
 * [Performance of Prototype of Optically Readout TPC with a <sup>55</sup>Fe source](https://inspirehep.net/files/a6ba8bcbc9cd74d81e99a545d00cba49)
 * [Performance of an optically read out time projection chamber with ultra-relativistic electrons](https://arxiv.org/pdf/2005.12272)
+* [Performance of Optically Readout GEM-based TPC with a <sup>55</sup>Fe source](https://arxiv.org/pdf/1905.04066)
+* [MPGD Optical Read Out for Directional Dark Matter Search](https://arxiv.org/pdf/1901.04192)
 
 ** Plots:
 
