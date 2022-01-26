@@ -24,11 +24,11 @@ Page maintained by: Davide Pinci
 
 ** Papers:
 
-* [Identification of low energy nuclear recoils in a gas time projection chamber with optical readout][https://arxiv.org/pdf/2007.12508]
-* [A density-based clustering algorithm for the CYGNO data analysis][https://arxiv.org/pdf/2007.01763]
-* [Stability and detection performance of a GEM-based Optical Readout TPC with He/CF_4 gas mixtures][https://arxiv.org/pdf/2007.00608]
-* [Performance of Prototype of Optically Readout TPC with a <sup>55</sup>Fe source][https://inspirehep.net/files/a6ba8bcbc9cd74d81e99a545d00cba49]
-* [Performance of an optically read out time projection chamber with ultra-relativistic electrons][https://arxiv.org/pdf/2005.12272]
+* [Identification of low energy nuclear recoils in a gas time projection chamber with optical readout](https://arxiv.org/pdf/2007.12508)
+* [A density-based clustering algorithm for the CYGNO data analysis](https://arxiv.org/pdf/2007.01763)
+* [Stability and detection performance of a GEM-based Optical Readout TPC with He/CF_4 gas mixtures](https://arxiv.org/pdf/2007.00608)
+* [Performance of Prototype of Optically Readout TPC with a <sup>55</sup>Fe source](https://inspirehep.net/files/a6ba8bcbc9cd74d81e99a545d00cba49)
+* [Performance of an optically read out time projection chamber with ultra-relativistic electrons](https://arxiv.org/pdf/2005.12272)
 
 ** Plots:
 
