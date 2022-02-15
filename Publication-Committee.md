@@ -85,6 +85,18 @@ In the normal case proceedings must be circulated inside the collaboration about
 
 Where N is the number of cubic meters or kilograms of gas.
 
+## Experiment Phases timeline
+1. **ORANGE**: 2015/2016
+   * Where: Sapienza Universita' di Roma
+1. **LEMON**: 2017/2018
+   * Where: Laboratori Nazionali di Frascati (LNF)
+1. **LIME**: 2019/2020
+   * Where: LNF
+1. **(CYGNO_1)**: 2021/2022
+   * Where: LNF and Laboratori Nazionali del Gran Sasso (LNGS)
+1. **(CYGNO_N)**: >= 2023
+   * Where: LNGS
+
 ## Acknowledgments sentences
 * **INITIUM ERC acknowledgments:**
 > “This project has received fundings under the European Union’s Horizon 2020 research and innovation programme from the European Research Council (ERC) grant agreement No 818744”
