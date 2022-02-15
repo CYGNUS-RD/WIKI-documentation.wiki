@@ -7,6 +7,7 @@
   * [Conference Participation](#Conference-Participation)
   * [Conference Proceedings](#Conference-Proceedings)
   * [Names of the detectors/experiments](#names-of-the-detectors--experiments)
+  * [Experiment Phases timeline](#Experiment-Phases-timeline)
   * [Acknowledgments sentences](#Acknowledgments-sentences)
   * [Author list](#Author-list)
 
