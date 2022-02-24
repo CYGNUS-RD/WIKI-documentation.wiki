@@ -6,7 +6,7 @@
 | Activity        | Wiki link | Main editor | Notes |
 | --------------- | --------- | -----------:| ----- |
 | Physics Case    | [Physics Case](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Physics-Case)          | Elisabetta Baracchini | |
-| Detector General| [Detector General](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Detector-General)          | [Davide Pinci]((https://github.com/davidepinci)) | |
+| Detector General| [Detector General](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Detector-General)          | [Davide Pinci](https://github.com/davidepinci) | |
 | Integration     | [Integration](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Integration)          | Giovanni Mazzitelli | |
 | Mechanics and Drawings | [Mechanics and Drawings](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Mechanics-and-Drawings)     | Sandro Tomassini | |
 | DAQ           | [DAQ](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/DAQ)              | Andrea Messina | |
