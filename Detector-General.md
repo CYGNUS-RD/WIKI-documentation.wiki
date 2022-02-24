@@ -6,7 +6,7 @@ Page maintained by: Davide Pinci
 # Contents 
   * [LEMON](#lemon-the-large-elliptical-module-for-optical-readout)
   * [LIME](#lime-the-long-imaging-module)
-  * [Overground data] (#overground-data-tackings)
+  * Info on overground data
   
 ***
 
