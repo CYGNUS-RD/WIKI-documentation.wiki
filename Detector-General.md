@@ -6,7 +6,7 @@ Page maintained by: Davide Pinci
 # Contents 
   * [LEMON](#lemon-the-large-elliptical-module-for-optical-readout)
   * [LIME](#lime-the-long-imaging-module)
-  * Info on overground data
+  * [Info on overground data](#overground-data-tackings)
   
 ***
 
@@ -59,9 +59,24 @@ Page maintained by: Davide Pinci
 ** Pictures and Drawings: [here](https://github.com/CYGNUS-RD/WIKI-documentation/tree/main/LIME_Figures) main material for slides can be found
 
 ## Overground Data Tackings
+The list of all runs taken in last years is [here](https://docs.google.com/spreadsheets/d/1y7KhjmAxXEgcvzMv9v3c0u9ivZVylWp7Z_pY3zyL9F8/edit?usp=sharing):
 
 ** waveforms meaning:
 
 - ch 0: trigger, for timing purpose;
-- ch1-ch4: PMTs. I'd say PMT1 is up-left and the we they go clockwise;
-- ch5-ch7: the GEMs. From the closest to the gas volume to the closest to the camera.
+- ch1-ch4: PMTs. PMT1 is up-left and then they go clockwise;
+- ch5-ch7: the GEMs. From the closest to the gas volume to the closest to the camera;
+
+** PMT HV supply:
+- the HV values used for the supply of the 4 PMTs are written in columns (AB-AE);
+- they usually are: 770V, 935V, 825V, 935V.
+
+** trigger logic:
+- the logic level indicates the minimum number of discriminated channels requested by the coincidence (from Logic Level 1 = "at least 1 PMT over-threshold" to Logic Level 4 = "all the 4 PMT over-threshold");
+
+** source position:
+- if it is a multiple of 5 cm it indicates the effective distance from the GEM plane in centimetres;
+- it it is 1 cm + a multiple of 5 cm, to get the effective distance from the GEM plane in centimetres, 1 cm should be subtracted;
+- if it is 50 cm (aka "parking position") the source is on a metallic screen. It is a no-source run;
+
+** 
