@@ -6,6 +6,7 @@ Page maintained by: Davide Pinci
 # Contents 
   * [LEMON](#lemon-the-large-elliptical-module-for-optical-readout)
   * [LIME](#lime-the-long-imaging-module)
+  * [Overground data] (#overground-data-tackings)
   
 ***
 
@@ -56,4 +57,11 @@ Page maintained by: Davide Pinci
 ** Plots:
 
 ** Pictures and Drawings: [here](https://github.com/CYGNUS-RD/WIKI-documentation/tree/main/LIME_Figures) main material for slides can be found
- 
+
+## Overground Data Tackings
+
+** waveforms meaning:
+
+- ch 0: trigger, for timing purpose;
+- ch1-ch4: PMTs. I'd say PMT1 is up-left and the we they go clockwise;
+- ch5-ch7: the GEMs. From the closest to the gas volume to the closest to the camera.
