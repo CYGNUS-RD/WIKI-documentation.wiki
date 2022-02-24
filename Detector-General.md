@@ -51,7 +51,7 @@ Page maintained by: Davide Pinci
 [here](https://github.com/CYGNUS-RD/WIKI-documentation/tree/main/LIME_Figures) main material for slides can be found
 
 ## Overground Data Tackings
-The list of all runs taken in last years is [here](https://docs.google.com/spreadsheets/d/1y7KhjmAxXEgcvzMv9v3c0u9ivZVylWp7Z_pY3zyL9F8/edit?usp=sharing):
+The list of all runs taken in last years is [here](https://docs.google.com/spreadsheets/d/1y7KhjmAxXEgcvzMv9v3c0u9ivZVylWp7Z_pY3zyL9F8/edit?usp=sharing)
 
 **waveforms meaning**:
 
