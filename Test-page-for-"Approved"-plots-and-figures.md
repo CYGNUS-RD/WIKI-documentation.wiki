@@ -19,3 +19,8 @@
 |https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png|Item 1
 |https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png|Item 1
 }}
+
+<gallery>
+|pino |gino
+|lino | tino
+</gallery>
