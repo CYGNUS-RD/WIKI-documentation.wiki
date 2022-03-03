@@ -16,7 +16,7 @@
 
 </td></tr></table>
 
-![](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png){:height="36px" width="36px"}
+![](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png){width="36px"}
 
 
 {{Gallery
