@@ -18,6 +18,7 @@
 
 ![](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png){ height="36px" width="36px" }
 
+<img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png" width="150">
 
 {{Gallery
 |https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png|Item 1
