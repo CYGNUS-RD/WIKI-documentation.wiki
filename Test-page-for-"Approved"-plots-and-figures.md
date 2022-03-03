@@ -11,7 +11,7 @@
 
 | *Figure* | *caption* | *notes* |
 | --------------- | --------- | -----------|
-| [![pipe]([fig1])][fig1] | Schematic view of the digitisation process |  | 
+| [![pipe][fig1]][fig1] | Schematic view of the digitisation process |  | 
 </td></tr></table>
 
 
