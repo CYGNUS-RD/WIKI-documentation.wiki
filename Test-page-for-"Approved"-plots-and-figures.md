@@ -9,6 +9,6 @@ Cygno "approved" figures to be used in conferences or other documents.
 | [digitization_MC_image.png](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png)
 | 
 |
-
+</td></tr></table>
 
 https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png
