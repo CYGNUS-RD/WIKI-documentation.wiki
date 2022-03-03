@@ -32,3 +32,13 @@ First Header  | Second Header | Third Header
 [31]: http://www.a-big-long-big-big-long-hyperlink/more-long-stuff?id=31
 [32]: http://www.a-big-long-big-big-long-hyperlink/more-long-stuff?id=32
 [33]: http://www.a-big-long-big-big-long-hyperlink/more-long-stuff?id=33
+
+
+<gallery>
+File:Example.jpg|Item 1
+File:Example.jpg|a link to [[Help:Contents]]
+File:Example.jpg
+File:Example.jpg|alt=An example image. It has flowers
+File:Example.jpg|''italic caption''
+Example.jpg|on page "{{PAGENAME}}"
+</gallery>
