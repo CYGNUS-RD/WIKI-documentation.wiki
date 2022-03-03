@@ -6,13 +6,14 @@
 | <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png" align="center" width="150" alt="Project icon"> | Schematic view of the digitisation process | [digitization_MC_image.png](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png) | |
 </td></tr></table>
 
+[fig1]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png
 
-| *Figure* | *caption* | *link* | *notes* |
+| *Figure* | *caption* | *notes* |
 | --------------- | --------- | -----------| ----- |
-| <img src=[fig1] align="center" width=250> | Schematic view of the digitisation process | [<img src="[fig1]" align="center" width="250">][fig1] | |
+| [<img src="[fig1]" align="center" width="250">][fig1] | Schematic view of the digitisation process |  | 
 </td></tr></table>
 
-[fig1]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png
+
 
 markdown-playground
 ===================
