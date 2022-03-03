@@ -9,6 +9,7 @@
 [fig1]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png
 [fig2]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png{:height="36px" width="36px"}
 
+|<div style="width:290px">property</div>| | |
 | *Figure* | *caption* | *notes* |
 | --------------- | --------- | -----------|
 | [![][fig1]][fig1] | Schematic view of the digitisation process |  | 
