@@ -6,7 +6,7 @@
 | *Figure* | *caption* | *notes* |
 | --------------- | --------- | ----- |
 | [<img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png" align="center" width="150">][fig1] | Schematic view of the digitisation process | |
-| [<img src="$[fig1]" align="center" width="150">][fig1] | Schematic view of the digitisation process | |
+| [<img src="[fig1]" align="center" width="150">][fig1] | Schematic view of the digitisation process | |
 </td></tr></table>
 
 
