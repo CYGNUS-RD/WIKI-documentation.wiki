@@ -21,3 +21,5 @@
 <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png" width="150">
 
 <img src="{[fig1]}" width="150">
+
+![my caption](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png){ width=250px }
