@@ -10,7 +10,7 @@
 
 | *Figure* | *caption* | *notes* |
 | --------------- | --------- | -----------|
-| [<img src="[fig1]" align="center" width="250">][fig1] | Schematic view of the digitisation process |  | 
+| [<img src="[fig1]" align="center" width="150">][fig1] | Schematic view of the digitisation process |  | 
 </td></tr></table>
 
 
