@@ -35,10 +35,5 @@ First Header  | Second Header | Third Header
 
 
 <gallery>
-File:Example.jpg|Item 1
-File:Example.jpg|a link to [[Help:Contents]]
-File:Example.jpg
-File:Example.jpg|alt=An example image. It has flowers
-File:Example.jpg|''italic caption''
-Example.jpg|on page "{{PAGENAME}}"
+https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png|Item 1
 </gallery>
