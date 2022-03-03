@@ -8,10 +8,11 @@
 
 | *Figure* | *caption* | *link* | *notes* |
 | --------------- | --------- | -----------:| ----- |
-| <img src=[fig1] align="center" width="150" alt="Project icon"> | Schematic view of the digitisation process | [digitization_MC_image.png][fig1] | |
+| <img src=[fig1] align="center" width=[Wfig]> | Schematic view of the digitisation process | [digitization_MC_image.png][fig1] | |
 </td></tr></table>
 
 [fig1]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png
+Wfig=250
 
 markdown-playground
 ===================
