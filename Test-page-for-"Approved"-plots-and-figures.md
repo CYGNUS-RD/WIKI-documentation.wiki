@@ -11,10 +11,10 @@
 
 | *Figure* | *caption* | *notes* |
 | --------------- | --------- | -----------|
-| [<img [fig2] align="center" width="150">][fig1] | Schematic view of the digitisation process |  | 
+| [![pipe](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png)][fig1] | Schematic view of the digitisation process |  | 
 </td></tr></table>
 
-![pipe](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png)
+
 
 
 {{Gallery
