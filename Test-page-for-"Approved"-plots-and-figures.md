@@ -23,3 +23,8 @@
 <img src="{[fig1]}" width="150">
 
 ![my caption](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png){ width=250px }
+
+<script>
+var domain_name="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png"
+</script>
+<img src=domain_name width="150">
