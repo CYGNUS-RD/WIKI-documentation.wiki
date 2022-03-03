@@ -5,7 +5,6 @@
 | *Figure* | *caption* | *link* | *notes* |
 | --------------- | --------- | -----------:| ----- |
 
-</td></tr></table>
 
 
 | <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png" align="center" width="150" alt="Project icon">
