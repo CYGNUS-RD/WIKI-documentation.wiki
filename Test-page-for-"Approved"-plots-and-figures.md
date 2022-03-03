@@ -7,11 +7,13 @@
 </td></tr></table>
 
 [fig1]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png
-[fig2]: src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png"
+[fig2]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png
 
 | *Figure* | *caption* | *notes* |
 | --------------- | --------- | -----------|
-| [![pipe][fig1]][fig1] | Schematic view of the digitisation process |  | 
+| [![][fig1]][fig1] | Schematic view of the digitisation process |  | 
+| [![][fig2]][fig2] | Schematic view of the digitisation process |  | 
+
 </td></tr></table>
 
 
