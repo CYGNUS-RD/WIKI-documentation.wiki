@@ -21,6 +21,6 @@
 }}
 
 <gallery>
-|pino |gino
+pino |gino
 |lino | tino
 </gallery>
