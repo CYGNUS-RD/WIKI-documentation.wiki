@@ -1,9 +1,9 @@
 
-Cygno "approved" figures to be used in conferences or other documents.
+### Cygno "approved" figures to be used in conferences or other documents.
 <table align="center"><tr><td align="center" width="9999">
 
 | gino |pino |cane|
-| Figure | caption | link | *notes* |
+| *Figure* | *caption* | *link* | *notes* |
 | --------------- | --------- | -----------:| ----- |
 
 </td></tr></table>
