@@ -3,7 +3,7 @@
 
 | *Figure* | *caption* | *link* | *notes* |
 | --------------- | --------- | -----------:| ----- |
-| <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png" align="center" width="150" alt="Project icon"> | Schematic view of the digitisation process | [digitization_MC_image.png][fig1] | |
+| [<img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png" align="center" width="150" alt="Project icon">][fig1] | Schematic view of the digitisation process | |
 </td></tr></table>
 
 [fig1]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png
