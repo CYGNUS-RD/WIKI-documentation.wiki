@@ -6,6 +6,13 @@
 | <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png" align="center" width="150" alt="Project icon"> | Schematic view of the digitisation process | [digitization_MC_image.png](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png) | |
 </td></tr></table>
 
+| *Figure* | *caption* | *link* | *notes* |
+| --------------- | --------- | -----------:| ----- |
+| <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png" align="center" width="150" alt="Project icon"> | Schematic view of the digitisation process | [digitization_MC_image.png][fig1] | |
+</td></tr></table>
+
+[fig1]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png
+
 markdown-playground
 ===================
 First Header  | Second Header | Third Header
