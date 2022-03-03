@@ -108,5 +108,5 @@ Where N is the number of cubic meters or kilograms of gas.
 * **INFN acknowledgements:**
 > “We want to thank General Services and Mechanical Workshops of Laboratori Nazionali di Frascati (LNF) and Laboratori Nazionali del Gran Sasso (LNGS) for their precious work and L. Leonzi (LNGS) for technical support.”
 
-## Author-list (Updated on 26/10/2021)
+## Author list
 https://github.com/CYGNO-publications/airtable/blob/master/data/authorlist.csv
