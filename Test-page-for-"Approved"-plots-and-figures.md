@@ -6,7 +6,7 @@
 
 | *Figure* | *caption and notes* |
 | -------- | ------------------- |
-| [![][fig5]][fig5] | example of a *jpeg* image (jpg file stored on GitHub) | 
+| [![][fig5]][fig5] | example of a *jpeg* image (jpeg file stored on GitHub) | 
 | [![][fig4]][fig4] | example of a *jpg* schematic drawing (jpg file stored on GitHub) | 
 | [![][fig3]][fig3] | example of a *pdf* schematic drawing (pdf file stored on GitHub) *PDF files DO NOT WORK*| 
 | [![][fig2]][fig2] | example of a *png* image from lime (png file stored on GitHub) | 
