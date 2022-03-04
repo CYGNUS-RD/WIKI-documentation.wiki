@@ -14,6 +14,7 @@
 <tr>
 <td> <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png" align="center"> </td>
 <td> <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png" align="center"> </td>
+<td> <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png" align="center"> </td>
 </tr>
 </table>
 
