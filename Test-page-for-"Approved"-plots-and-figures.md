@@ -6,7 +6,7 @@
 
 
 
-<table align="center" style="width:10" >
+<table align="center" style="width:10px" >
 <tr>
 <td> Figure </td>
 <td> Figure </td>
