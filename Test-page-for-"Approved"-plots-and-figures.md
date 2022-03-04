@@ -1,4 +1,4 @@
-[fig5]: https://drive.google.com/drive/folders/1LW-yXXV49nVyeNhSRNRd0MCtZVYsLXfh
+[fig5]: https://drive.google.com/file/d/1-2RFUPEJ18rwnZU5ka9zx7fnwonXMkHf/view?usp=sharing
 [fig4]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/Lime_with_tags.jpg
 [fig3]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/FieldCageCoilsScheme_Cesidio.pdf
 [fig2]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/1000ms-136.PNG
