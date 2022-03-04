@@ -1,0 +1,40 @@
+| rowspan="8" valign="top" width="120" | [[File:Information.png|]]
+! colspan="2" align="left" | <font face="Arial Black" size="5" style="text-transform: uppercase;"> Heading A </font>
+| rowspan="8" valign="top" align="center" width="150" | [[File:Example.jpg|]]
+! colspan="2" align="left" | <font face="Arial Black" size="5" style="text-transform: uppercase;"> Heading B </font>
+|-
+! align="left" | Item A Detail 1:
+| Item A Info 1
+! align="left" | Item B Detail 1: 
+| Item B Info 1
+|-
+! align="left" | Item A Detail 2:
+| Item A Info 2
+! align="left" | Item B Detail 2: 
+| Item B Info 2
+|-
+! align="left" | Item A Detail 3:
+| Item A Info 3
+! align="left" | Item B Detail 3: 
+| Item B Info 3
+|-
+! align="left" | Item A Detail 4:
+| Item A Info 4
+! align="left" | Item B Detail 4: 
+| Item B Info 4
+|-
+!
+|
+! align="left" | Item B Detail 5:
+| Item B Info 5
+|-
+!
+|
+! align="left" | Item B Detail 6: 
+| Item B Info 6
+|-
+!
+|
+! 
+| 
+|-
