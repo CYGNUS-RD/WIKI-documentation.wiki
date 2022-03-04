@@ -12,8 +12,8 @@
 <td> Figure </td>
 </tr>
 <tr>
-<td> [![][fig2]][fig2] </td>
-<td> [![][fig2]][fig2] </td>
+<td> <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png" align="center"> </td>
+<td> <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png" align="center" width="150"> </td>
 </tr>
 </table>
 
