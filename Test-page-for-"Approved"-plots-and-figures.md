@@ -6,13 +6,12 @@
 
 
 
-<table align="center"><tr><td align="center" width="10%">
-
+<table align="center" style="width:100%" >
 | *Figure* | *caption* | *notes* |
 | --------------- | --------- | ----- |
 | <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png" align="center" width="150"> | Schematic view of the digitisation process | |
 | [![][fig2]][fig2] | Schematic view of the digitisation process | |
-</td></tr></table>
+</table>
 
 
 | *Figure* | *caption* | *notes* |
