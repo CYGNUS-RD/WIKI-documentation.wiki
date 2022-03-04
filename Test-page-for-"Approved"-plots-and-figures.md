@@ -7,7 +7,12 @@
 
 
 <table align="center" style="width:100%" >
-<tr><td>
+<tr>
+<td> Figure </td>
+<td> Figure </td>
+</tr>
+</table>
+
 | *Figure* | *caption* | *notes* |
 | --------------- | --------- | ----- |
 | <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png" align="center" width="150"> | Schematic view of the digitisation process | |
