@@ -24,8 +24,8 @@
 | [![][fig2]][fig2] | Schematic view of the digitisation process | |
 </tr></td></table>
 
-<pre>
-| *Figure* | *caption-or-description-of-the-figure* | *notes* |
+
+| *Figure* | `          *caption*           `|`             *notes*        ` |
 | -------- | -------------------------------------- | ------- |
 | *Figure* | *caption-or-description-of-the-figure* | *notes* |
 | *Figure* |                                                             | *notes* |
