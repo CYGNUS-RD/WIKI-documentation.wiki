@@ -1,15 +1,17 @@
 
 <link href="style.css" rel="stylesheet"></link>
 
-[fig1]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png
-[fig2]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png
-
-```
+<style>
 img[src*="#thumbnail"] {
    width:150px;
    height:100px;
 }
-```
+</style>
+
+[fig1]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png
+[fig2]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png
+
+
 
 <table align="center"><tr><td align="center" width="9999">
 
