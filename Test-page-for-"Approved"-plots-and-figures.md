@@ -24,4 +24,4 @@
 
 </td></tr></table>
 
-![]([fig1]#thumbnail)
+![]([fig1])
