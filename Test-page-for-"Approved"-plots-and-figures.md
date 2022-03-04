@@ -1,3 +1,5 @@
+<link href="style.css" rel="stylesheet"></link>
+
 [fig1]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png
 [fig2]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png
 
