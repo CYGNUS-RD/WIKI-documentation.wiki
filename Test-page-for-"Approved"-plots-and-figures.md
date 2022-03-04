@@ -16,7 +16,7 @@
 
 
 | *Figure* | *caption* | *notes* |
-| --------------- | --------- | ----- |
+| - | ---------------------------- | - |
 | [![][fig1]][fig1] | Schematic view of the digitisation process | [![][fig1]][fig1] | 
 | [![][fig2]][fig2] | Schematic view of the digitisation process | [![][fig2]][fig2] | 
 
