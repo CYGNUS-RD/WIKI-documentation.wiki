@@ -14,7 +14,7 @@
 | [<img src="[fig1]" align="center" width="150">][fig1] | Schematic view of the digitisation process | |
 </td></tr></table>
 
-
+<table align="center"><tr><td align="center" width="9999">
 | *Figure* | *caption* | *notes* |
 | --------------- | --------- | -----------|
 | [![][fig1]][fig1] | Schematic view of the digitisation process |  | 
@@ -22,4 +22,3 @@
 
 </td></tr></table>
 
-![][fig1]
