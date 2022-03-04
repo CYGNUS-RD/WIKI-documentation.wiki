@@ -6,7 +6,7 @@
 
 
 
-<table align="center"><tr><td align="center" width="50%">
+<table align="center"><tr><td align="center" width="10%">
 
 | *Figure* | *caption* | *notes* |
 | --------------- | --------- | ----- |
