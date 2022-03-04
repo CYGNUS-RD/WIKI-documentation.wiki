@@ -1,15 +1,8 @@
 ***
 
 # Contents <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon"> 
- * [Meetings](#Meetings) 
- * [How to run the digitization](https://github.com/CYGNUS-RD/digitization#readme)
- * [Simulated data sample list and location - `_to be created_`]()
- * [Montecarlo simulation of the digitization process in CYGNO](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_description.md)
-
+ * [How to add images or plots](#HowTo) 
 ***
-
-## Meetings
-The `CYGNO simulation meeting` is usually on Mondays every two weeks at 2:30PM (Europe/Rome)
 
 [fig5]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/cathode.jpeg
 [fig4]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/Lime_with_tags.jpg
@@ -27,3 +20,6 @@ The `CYGNO simulation meeting` is usually on Mondays every two weeks at 2:30PM (
 ||&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 
 [//]: # (do not remove the previous blanks! needed for table formatting)
+
+## HowTo
+The `CYGNO simulation meeting` is usually on Mondays every two weeks at 2:30PM (Europe/Rome)
