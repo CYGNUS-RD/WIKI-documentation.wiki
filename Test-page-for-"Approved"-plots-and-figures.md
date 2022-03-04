@@ -25,7 +25,7 @@
 </tr></td></table>
 
 
-| *Figure* | `          *caption*           `|`             *notes*        ` |
+| *Figure* | '          *caption*           '|'             *notes*        '|
 | -------- | -------------------------------------- | ------- |
 | *Figure* | *caption-or-description-of-the-figure* | *notes* |
 | *Figure* |                                                             | *notes* |
