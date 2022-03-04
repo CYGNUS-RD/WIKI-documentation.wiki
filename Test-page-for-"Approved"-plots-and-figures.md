@@ -1,3 +1,11 @@
+<head>
+<style>
+p {
+  text-align: center;
+  color: red;
+} 
+</style>
+</head>
 
 <link href="style.css" rel="stylesheet"></link>
 
