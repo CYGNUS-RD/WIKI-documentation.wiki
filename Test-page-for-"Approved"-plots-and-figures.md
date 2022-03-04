@@ -11,6 +11,10 @@
 <td> Figure </td>
 <td> Figure </td>
 </tr>
+<tr>
+<td> [![][fig2]][fig2] </td>
+<td> [![][fig2]][fig2] </td>
+</tr>
 </table>
 
 | *Figure* | *caption* | *notes* |
