@@ -22,4 +22,9 @@
 [//]: # (do not remove the previous blanks! needed for table formatting)
 
 ## HowTo
-The `CYGNO simulation meeting` is usually on Mondays every two weeks at 2:30PM (Europe/Rome)
+To add a picture or a plot to this list:
+1) Upload the figure to GitHub in the repository balboa
+2) go to the figure and copy the link 
+3) add at the beginning of this page a line in the form `[figN]: link` where N is the number for the new figure and link is the link you previously copied
+4) add at the beginning of the table a line in the form:
+  `| [![][figN]][figN] | "caption" | `
