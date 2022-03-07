@@ -8,8 +8,8 @@
 [fig2]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/1000ms-136.PNG
 [fig1]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png
 
-| *Figure* | *caption and notes* |
-| -------- | ------------------- |
+[//]: #| *Figure* | *caption and notes* |
+[//]: #| -------- | ------------------- |
 | [![][fig5]][fig5] | example of a *jpeg* image (jpeg file stored on GitHub) | 
 | [![][fig4]][fig4] | example of a *jpg* schematic drawing (jpg file stored on GitHub) | 
 | [![][fig3]][fig3] | example of a *pdf* schematic drawing (pdf file stored on GitHub) *PDF files DO NOT WORK*| 
