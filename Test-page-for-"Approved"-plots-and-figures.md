@@ -21,8 +21,8 @@
 
 ## HowTo
 To add a picture or a plot to this list:
-1) Upload the figure to GitHub in the repository balboa
-2) Go to the figure and copy the link; is something like "https://github.com/CYGNUS-RD/WIKI-documentation/blob/digitization_MC/myfigure.jpeg" depending on where you uploaded it on GitHub
+1) Upload the figure to GitHub in the repository 
+2) Go to the figure and copy the link; is something like "https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/mydir/myfigure.jpeg" depending on where you uploaded it on GitHub
 4) Edit this page
 3) At the beginning of this page, add a line in the form `[figN]: link` where N is the number for the new figure and link is the link you previously copied
 4) At the beginning of the table in this page, add a line in the form:
