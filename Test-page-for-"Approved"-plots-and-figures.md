@@ -1,7 +1,5 @@
 ***
-
-# Contents <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon"> 
- * [How to add images or plots](#HowTo) 
+ * [How to add images or plots](#HowTo) <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon"> 
 ***
 
 [fig5]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/cathode.jpeg
@@ -24,7 +22,9 @@
 ## HowTo
 To add a picture or a plot to this list:
 1) Upload the figure to GitHub in the repository balboa
-2) go to the figure and copy the link 
-3) add at the beginning of this page a line in the form `[figN]: link` where N is the number for the new figure and link is the link you previously copied
-4) add at the beginning of the table a line in the form:
+2) Go to the figure and copy the link; is something like "https://github.com/CYGNUS-RD/WIKI-documentation/blob/digitization_MC/myfigure.jpeg" depending on where you uploaded it on GitHub
+4) Edit this page
+3) At the beginning of this page, add a line in the form `[figN]: link` where N is the number for the new figure and link is the link you previously copied
+4) At the beginning of the table in this page, add a line in the form:
   `| [![][figN]][figN] | "caption" | `
+5) Save
