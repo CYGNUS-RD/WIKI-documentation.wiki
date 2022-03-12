@@ -65,6 +65,7 @@ The list of all runs taken in last years is [here](https://docs.google.com/sprea
 
 **trigger logic**:
 - the logic level indicates the minimum number of discriminated channels requested by the coincidence (from Logic Level 1 = "at least 1 PMT over-threshold" to Logic Level 4 = "all the 4 PMT over-threshold");
+- 15 mV threshold was set;
 
 **rates**:
 - trigger and/or PMT rates were recorded on columns AF-AH;
