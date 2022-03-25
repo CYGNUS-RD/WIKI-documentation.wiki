@@ -18,7 +18,7 @@ Page maintained by: Davide Pinci
 * GEM: surface 200 x 240 mm<sup>2</sup> 50 &mu;m think - holes 50 &mu;m diametre, 140 &mu;m pitch
 * Camera: [Orca Flash 4](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/C11440-22CU%20C11440-22CU01%20Instruction%20manual_E_v.1.4.pdf) 2000 x 2000 pixels
 * Lens: [Schneider Xenon](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/XN-0.95-25.pdf) with 25.6 mm focal length and 0.95 aperture;
-* Demagnification of the image: 19.25 - geometrical acceptance 1.7 × 10<sup>−4</sup> 
+* Demagnification of the image: 19.25 - [geometrical acceptance](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/omega.pdf) 1.7 × 10<sup>−4</sup> 
 * Photomultiplier: one 50×50 mm<sup>2</sup>2, HZC Photonics XP3392
 
  **Papers**:
