@@ -43,7 +43,7 @@ Page maintained by: Davide Pinci
 * GEM: surface 330 x 330 mm<sup>2</sup> 50 &mu;m think - holes 50 &mu;m diametre, 140 &mu;m pitch
 * Camera: [ORCA-Fusion](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/C14440-20UP_IM_En.pdf), 2304 x 2304 pixels
 * Lens: [Schneider Xenon](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/XN-0.95-25.pdf) with 25.6 mm focal length and 0.95 aperture;
-* Demagnification of the image: 39.50 - [geometrical acceptance](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/omega.pdf) = 4.2 × 10<sup>−5</sup> 
+* Demagnification of the image: 39.50 - [geometrical acceptance](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/omega.pdf) = 4.2 × 10<sup>−5</sup> - operating distance 623 mm;
 * Photomultiplier: four 22 mm diameter, Hamamatsu R7378
 
 
