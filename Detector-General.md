@@ -18,7 +18,7 @@ Page maintained by: Davide Pinci
 * GEM: surface 200 x 240 mm<sup>2</sup> 50 &mu;m think - holes 50 &mu;m diametre, 140 &mu;m pitch
 * Camera: [Orca Flash 4](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/C11440-22CU%20C11440-22CU01%20Instruction%20manual_E_v.1.4.pdf) 2048 x 2048 pixels
 * Lens: [Schneider Xenon](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/XN-0.95-25.pdf) with 25.6 mm focal length and 0.95 aperture;
-* Demagnification of the image: 19.25 - [geometrical acceptance](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/omega.pdf) = 1.7 × 10<sup>−4</sup> - operating distance 525 mm;
+* Demagnification of the image: 19.25 - [geometrical acceptance](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/omega.pdf) = 1.8 × 10<sup>−4</sup> - operating distance 525 mm;
 * Photomultiplier: one 50×50 mm<sup>2</sup>2, HZC Photonics XP3392
 
  **Papers**:
@@ -43,7 +43,7 @@ Page maintained by: Davide Pinci
 * GEM: surface 330 x 330 mm<sup>2</sup> 50 &mu;m think - holes 50 &mu;m diametre, 140 &mu;m pitch
 * Camera: [ORCA-Fusion](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/C14440-20UP_IM_En.pdf), 2304 x 2304 pixels
 * Lens: [Schneider Xenon](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/XN-0.95-25.pdf) with 25.6 mm focal length and 0.95 aperture;
-* Demagnification of the image: 39.50 - [geometrical acceptance](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/omega.pdf) = 4.2 × 10<sup>−5</sup> - operating distance 623 mm;
+* Demagnification of the image: 39.50 - [geometrical acceptance](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/omega.pdf) = 1.2 × 10<sup>−4</sup> - operating distance 623 mm;
 * Photomultiplier: four 22 mm diameter, Hamamatsu R7378
 
 
