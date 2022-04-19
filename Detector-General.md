@@ -44,7 +44,7 @@ Page maintained by: Davide Pinci
 * Camera: [ORCA-Fusion](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/C14440-20UP_IM_En.pdf), 2304 x 2304 pixels
 * Lens: [Schneider Xenon](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/XN-0.95-25.pdf) with 25.6 mm focal length and 0.95 aperture;
 * Demagnification of the image: 39.50 - [geometrical acceptance](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/omega.pdf) = 1.2 × 10<sup>−4</sup> - operating distance 623 mm;
-* 155 &mu;m x 155 &mu;m <sup>2</sup> per pixel
+* (155 x 155) &mu;m <sup>2</sup> per pixel
 * Photomultiplier: four 22 mm diameter, Hamamatsu R7378
 
 
