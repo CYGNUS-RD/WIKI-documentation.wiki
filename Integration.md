@@ -4,7 +4,7 @@ Page maintained by: Giovanni Mazzitelli
 ***
 * [Weekly Tue. 9.00 am Meeting](https://meet.google.com/fqs-ymab-aiu)
 * [Presentations](https://agenda.infn.it/category/1149/)
-* [latest update](https://indico.gssi.it/event/334/contributions/892/attachments/424/656/It_could_work.pdf)
+* [latest update GM](https://indico.gssi.it/event/334/contributions/892/attachments/424/656/It_could_work.pdf), [VCI 2022](https://indico.cern.ch/event/1044975/contributions/4663654/attachments/2394574/4094022/VCI2022.pdf)
 
 **LIME**
 
