@@ -26,5 +26,5 @@ Page maintained by: Giovanni Mazzitelli
 
 * Access to CYGNO [Computing Infrastructures](https://github.com/CYGNUS-RD/cygno/blob/main/infrastructure.md)
 * Last authorised users lists: [PDF 1](https://drive.google.com/file/d/14V3hmyuBQwWEDL8xGzpvbDD9Ao2NCUrY/), [PDF 2](https://drive.google.com/file/d/1cKLnewn4DVk3yvPlbvDH0rt4u55XJ3Qq/)
-* GUEST ACCESS LNGS [https://www.lngs.infn.it/en/acces-rules/](https://www.lngs.infn.it/en/acces-rules/)
-* GUEST ACCESS LNF [http://dr.lnf.infn.it/dr-users/external-users/](http://dr.lnf.infn.it/dr-users/external-users/)
+* GUEST ACCESS LNGS [https://www.lngs.infn.it/en/acces-rules/](https://www.lngs.infn.it/en/acces-rules/) (to be sign by Baracchini)
+* GUEST ACCESS LNF [http://dr.lnf.infn.it/dr-users/external-users/](http://dr.lnf.infn.it/dr-users/external-users/) (to be sign by Mazzitelli)
