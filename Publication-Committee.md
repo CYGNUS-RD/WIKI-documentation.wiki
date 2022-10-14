@@ -19,7 +19,7 @@
 **Composition:** The Authorship and Conference Committee, PubComm, (PC) is formed by four members plus two members ex-officio.
 Every two years two new members are elected by the Responsabili Locali (RL) and remain in charge for two years. Each member can stay in the committee for four years maximum. Every two years a new chair is nominated by the committee members. Next election is scheduled for September 2022 for the two old members only.
 
-**Current members:** Giovanni Maccarrone (chair), Fernando Amaro, Emanuele Di Marco, Fabrizio Petrucci
+**Current members:** Fabrizio Petrucci (chair as of October 2022), Fernando Amaro, Andrea Messina, Giovanni Maccarrone (up to end of 2022), Giorgio Dho (as of 2023)
 Ex-officio as Spokepersons : Elisabetta Baracchini, Davide Pinci
 
 ## Authorship
