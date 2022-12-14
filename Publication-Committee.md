@@ -1,7 +1,7 @@
 <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="center" width="250" alt="Project icon">
 
 ***
-# Contents <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon">
+# Contents 
 
   * [The Committee](#The-Publication-Committee)
   * [Authorship](#Authorship)
