@@ -4,7 +4,7 @@
 ### Links to the Wiki pages for the different activities are listed in the table:
 
 | Activity        | Wiki link | Main editor | Used |
-| --------------- | --------- | -----------:| ----- |
+| --------------- | --------- | -----------:| -----: |
 | Physics Case    | [Physics Case](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Physics-Case)          | Elisabetta Baracchini | NO |
 | Detector General| [Detector General](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Detector-General)          | [Davide Pinci](https://github.com/davidepinci) | ~YES |
 | Integration     | [Integration](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Integration)          | Giovanni Mazzitelli | YES! |
