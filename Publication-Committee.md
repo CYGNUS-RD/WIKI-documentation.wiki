@@ -2,7 +2,6 @@
 
 ***
 # Contents 
-
   * [The Committee](#The-Publication-Committee)
   * [Authorship](#Authorship)
   * [Paper Submission Procedure](#Paper-Submission-Procedure)
