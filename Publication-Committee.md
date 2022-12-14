@@ -11,7 +11,6 @@
   * [Experiment Phases timeline](#Experiment-Phases-timeline)
   * [Acknowledgments sentences](#Acknowledgments-sentences)
   * [Author list](#Author-list)
-
 ***
 
 ## The Publication Committee
