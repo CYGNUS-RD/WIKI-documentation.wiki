@@ -2,6 +2,7 @@
 
 ***
 # Contents <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon">
+
   * [The Committee](#The-Publication-Committee)
   * [Authorship](#Authorship)
   * [Paper Submission Procedure](#Paper-Submission-Procedure)
