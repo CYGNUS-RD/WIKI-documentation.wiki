@@ -1,3 +1,4 @@
+<img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="center" width="250" alt="Project icon">
 <table align="center"><tr><td align="center" width="9999">
 <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="center" width="250" alt="Project icon">
 
