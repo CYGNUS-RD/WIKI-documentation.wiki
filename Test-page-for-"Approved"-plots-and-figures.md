@@ -4,7 +4,6 @@
 
 [fig11]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LEMON_Figures/rinc.png
 [fig10]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LEMON_Figures/lemon.png
-[fig9]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LEMON_Figures/lead_case.key
 [fig8]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LEMON_Figures/I1Run811_Fe.png
 [fig7]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LEMON_Figures/I1Run806_Fe.png
 [fig6]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LEMON_Figures/I1Run804_Fe.png
@@ -18,7 +17,6 @@
 | -------- | ------------------- |
 | [![][fig11]][fig11] | example of a nuclear recoil in LEMON | 
 | [![][fig10]][fig10] | LEMON | 
-| [![][fig9]][fig9] | LEMON within the lead shield| 
 | [![][fig8]][fig8] | example of a event in LEMON | 
 | [![][fig7]][fig7] | example of a event in LEMON | 
 | [![][fig6]][fig6] | example of a event in LEMON | 
