@@ -16,10 +16,10 @@
 | *Figure* | *caption and notes* |
 | -------- | ------------------- |
 | [![][fig11]][fig11] | example of a nuclear recoil in LEMON | 
-| [![][fig10]][fig10] | LEMON | 
-| [![][fig8]][fig8] | example of a event in LEMON | 
-| [![][fig7]][fig7] | example of a event in LEMON | 
-| [![][fig6]][fig6] | example of a event in LEMON | 
+| [![][fig10]][fig10] | LEMON drawings | 
+| [![][fig8]][fig8] | LEMON exposed to neutrons at FNG | 
+| [![][fig7]][fig7] | LEMON exposed to neutrons at FNG | 
+| [![][fig6]][fig6] | LEMON exposed to neutrons at FNG | 
 | [![][fig5]][fig5] | example of a *jpeg* image (jpeg file stored on GitHub) | 
 | [![][fig4]][fig4] | example of a *jpg* schematic drawing (jpg file stored on GitHub) | 
 | [![][fig3]][fig3] | example of a *pdf* schematic drawing (pdf file stored on GitHub) *PDF files DO NOT WORK*| 
