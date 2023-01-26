@@ -2,6 +2,12 @@
  * [How to add images or plots](#HowTo) <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon"> 
 ***
 
+[fig11]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LEMON_Figures/rinc.png
+[fig10]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LEMON_Figures/lemon.png
+[fig9]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LEMON_Figures/lead_case.key
+[fig8]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LEMON_Figures/I1Run811_Fe.png
+[fig7]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LEMON_Figures/I1Run806_Fe.png
+[fig6]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LEMON_Figures/I1Run804_Fe.png
 [fig5]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/cathode.jpeg
 [fig4]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/Lime_with_tags.jpg
 [fig3]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/FieldCageCoilsScheme_Cesidio.pdf
@@ -10,6 +16,12 @@
 
 | *Figure* | *caption and notes* |
 | -------- | ------------------- |
+| [![][fig11]][fig11] | example of a nuclear recoil in LEMON | 
+| [![][fig10]][fig10] | LEMON | 
+| [![][fig9]][fig9] | LEMON within the lead shield| 
+| [![][fig8]][fig8] | example of a event in LEMON | 
+| [![][fig7]][fig7] | example of a event in LEMON | 
+| [![][fig6]][fig6] | example of a event in LEMON | 
 | [![][fig5]][fig5] | example of a *jpeg* image (jpeg file stored on GitHub) | 
 | [![][fig4]][fig4] | example of a *jpg* schematic drawing (jpg file stored on GitHub) | 
 | [![][fig3]][fig3] | example of a *pdf* schematic drawing (pdf file stored on GitHub) *PDF files DO NOT WORK*| 
