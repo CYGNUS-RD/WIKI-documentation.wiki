@@ -3,9 +3,9 @@ Page maintained by: Giovanni Mazzitelli
 <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon">
 
 ***
-* [Weekly Tue. 9.00 am ZOOM](https://infn-it.zoom.us/j/87829819377)
-* [indico CYGNO meetings](https://agenda.infn.it/category/1149/)
-* [latest update GM](https://indico.gssi.it/event/334/contributions/892/attachments/424/656/It_could_work.pdf), [VCI 2022](https://indico.cern.ch/event/1044975/contributions/4663654/attachments/2394574/4094022/VCI2022.pdf), [AI@INFN](https://agenda.infn.it/event/29907/contributions/162511/attachments/90316/121650/WS%20AI%40INFN.pdf)
+* [Weekly Design and Construction meeting ZOOM](https://infn-it.zoom.us/j/87829819377)
+* [Indico CYGNO meetings](https://agenda.infn.it/category/1149/)
+* [Latest update GM](https://indico.gssi.it/event/334/contributions/892/attachments/424/656/It_could_work.pdf), [VCI 2022](https://indico.cern.ch/event/1044975/contributions/4663654/attachments/2394574/4094022/VCI2022.pdf), [AI@INFN](https://agenda.infn.it/event/29907/contributions/162511/attachments/90316/121650/WS%20AI%40INFN.pdf)
 
 **LIME**
 
