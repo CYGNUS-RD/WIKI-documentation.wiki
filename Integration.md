@@ -4,7 +4,7 @@ Page maintained by: Giovanni Mazzitelli
 
 ***
 * [Weekly Tue. 9.00 am ZOOM](https://infn-it.zoom.us/j/87829819377)
-* [Presentations](https://agenda.infn.it/category/1149/)
+* [indico CYGNO meetings](https://agenda.infn.it/category/1149/)
 * [latest update GM](https://indico.gssi.it/event/334/contributions/892/attachments/424/656/It_could_work.pdf), [VCI 2022](https://indico.cern.ch/event/1044975/contributions/4663654/attachments/2394574/4094022/VCI2022.pdf), [AI@INFN](https://agenda.infn.it/event/29907/contributions/162511/attachments/90316/121650/WS%20AI%40INFN.pdf)
 
 **LIME**
