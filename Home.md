@@ -7,7 +7,7 @@
 | --------------- | --------- | -----------:| -----: |
 | Physics Case    | [Physics Case](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Physics-Case)          | Elisabetta Baracchini | NO |
 | Detector General| [Detector General](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Detector-General)          | [Davide Pinci](https://github.com/davidepinci) | ~YES |
-| Integration     | [Integration](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Integration)          | [Giovanni Mazzitelli] (https://github.com/gmazzitelli/) | YES! |
+| Integration     | [Integration](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Integration)          | [Giovanni Mazzitelli](https://github.com/gmazzitelli/) | YES! |
 | Mechanics and Drawings | [Mechanics and Drawings](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Mechanics-and-Drawings)     | Sandro Tomassini | NO |
 | DAQ           | [DAQ](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/DAQ)              | Andrea Messina | NO |
 | Slow Control + Gas | [Slow Control + Gas](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Slow-Control-+-Gas)         | Francesco Renga | NO |
