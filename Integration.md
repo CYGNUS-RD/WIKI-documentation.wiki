@@ -22,7 +22,7 @@ Page maintained by: Giovanni Mazzitelli
 * [RAE](https://drive.google.com/drive/folders/1YEQYd6WLaKy3MmAnuW6SpJPLuh9A0H9F)
 
 **Computing Infrastructure and Middle Ware**
-* [Computing infrastructures](https://github.com/CYGNUS-RD/cygno/blob/main/infrastructure.md)
+* [Computing infrastructure](https://github.com/CYGNUS-RD/cygno/blob/main/infrastructure.md)
 * Repository [https://github.com/CYGNUS-RD/middleware](https://github.com/CYGNUS-RD/middleware)
 * cygno library and tools [https://github.com/CYGNUS-RD/cygno](https://github.com/CYGNUS-RD/cygno)
 * DODAS dev for [CYGNO](https://github.com/gmazzitelli/dodas-docker-images/tree/master/docker/CYGNO), official repo [DODAS](https://github.com/DODAS-TS/dodas-docker-images)
