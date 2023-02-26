@@ -22,6 +22,7 @@ Page maintained by: Giovanni Mazzitelli
 * [RAE](https://drive.google.com/drive/folders/1YEQYd6WLaKy3MmAnuW6SpJPLuh9A0H9F)
 
 **Middle Ware**
+* computing infrastructure [Computing Infrastructures](https://github.com/CYGNUS-RD/cygno/blob/main/infrastructure.md)
 * repository [https://github.com/CYGNUS-RD/middleware](https://github.com/CYGNUS-RD/middleware)
 * cygno library and tools [https://github.com/CYGNUS-RD/cygno](https://github.com/CYGNUS-RD/cygno)
 * storage worker ([HoKaWo](https://github.com/CYGNUS-RD/cygno/blob/main/HoKaWo.md))
@@ -32,5 +33,5 @@ Page maintained by: Giovanni Mazzitelli
 * GUEST ACCESS LNGS [https://www.lngs.infn.it/en/acces-rules/](https://www.lngs.infn.it/en/acces-rules/) (to be sign by Baracchini)
 * GUEST ACCESS LNF [http://dr.lnf.infn.it/dr-users/external-users/](http://dr.lnf.infn.it/dr-users/external-users/) (to be sign by Mazzitelli)
 * LNGS Authorised users lists: [PDF 1](https://drive.google.com/file/d/14V3hmyuBQwWEDL8xGzpvbDD9Ao2NCUrY/), [PDF 2](https://drive.google.com/file/d/1cKLnewn4DVk3yvPlbvDH0rt4u55XJ3Qq/)
-* Usage and Access to CYGNO [Computing Infrastructures](https://github.com/CYGNUS-RD/cygno/blob/main/infrastructure.md)
+* Usage and Access to CYGNO [Computing Infrastructures](https://github.com/CYGNUS-RD/cygno/blob/main/infrastructure.md#signup-on-computing-ressources-needed-for-all-resources-cloud-lngs-lnf)
 
