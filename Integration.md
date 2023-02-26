@@ -22,7 +22,7 @@ Page maintained by: Giovanni Mazzitelli
 * [RAE](https://drive.google.com/drive/folders/1YEQYd6WLaKy3MmAnuW6SpJPLuh9A0H9F)
 
 **Middle Ware**
-* computing infrastructure [Computing Infrastructures](https://github.com/CYGNUS-RD/cygno/blob/main/infrastructure.md)
+* [computing infrastructures](https://github.com/CYGNUS-RD/cygno/blob/main/infrastructure.md)
 * repository [https://github.com/CYGNUS-RD/middleware](https://github.com/CYGNUS-RD/middleware)
 * cygno library and tools [https://github.com/CYGNUS-RD/cygno](https://github.com/CYGNUS-RD/cygno)
 * storage worker ([HoKaWo](https://github.com/CYGNUS-RD/cygno/blob/main/HoKaWo.md))
