@@ -21,11 +21,10 @@ Page maintained by: Giovanni Mazzitelli
 * [CADs](https://drive.google.com/drive/folders/1xCtSEFKBIeHuD0Zd3aNd9_SKJKzjL0X_)
 * [RAE](https://drive.google.com/drive/folders/1YEQYd6WLaKy3MmAnuW6SpJPLuh9A0H9F)
 
-**Middle Ware**
-* [computing infrastructures](https://github.com/CYGNUS-RD/cygno/blob/main/infrastructure.md)
-* repository [https://github.com/CYGNUS-RD/middleware](https://github.com/CYGNUS-RD/middleware)
+**Computing Infrastructure and Middle Ware**
+* [Computing infrastructures](https://github.com/CYGNUS-RD/cygno/blob/main/infrastructure.md)
+* Repository [https://github.com/CYGNUS-RD/middleware](https://github.com/CYGNUS-RD/middleware)
 * cygno library and tools [https://github.com/CYGNUS-RD/cygno](https://github.com/CYGNUS-RD/cygno)
-* storage worker ([HoKaWo](https://github.com/CYGNUS-RD/cygno/blob/main/HoKaWo.md))
 * DODAS dev for [CYGNO](https://github.com/gmazzitelli/dodas-docker-images/tree/master/docker/CYGNO), official repo [DODAS](https://github.com/DODAS-TS/dodas-docker-images)
 
 **GENEARAL**
