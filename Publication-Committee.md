@@ -107,6 +107,8 @@ Where N is the number of cubic meters or kilograms of gas.
 
 * **INFN acknowledgements:**
 > “We want to thank General Services and Mechanical Workshops of Laboratori Nazionali di Frascati (LNF) and Laboratori Nazionali del Gran Sasso (LNGS) for their precious work and L. Leonzi (LNGS) for technical support.”
+* **PNRR acknowledgements:**
+> “This work is (partially) supported by ICSC – Centro Nazionale di Ricerca in High Performance Computing, Big Data and Quantum Computing, funded by European Union – NextGenerationEU.”
 
 ## Author list
 https://github.com/CYGNO-publications/airtable/blob/master/data/authorlist.csv
