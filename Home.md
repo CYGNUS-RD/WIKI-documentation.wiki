@@ -15,4 +15,5 @@
 | Simulation (SRIM+Geant4+Garfield)  | [Simulation](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Simulation:-SRIM---Geant4---Garfield)      | Giulia D'Imperio | ~YES |
 | Digitization | [Digitization](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Digitization)      |    [Fabrizio Petrucci](https://github.com/fabriziopetrucci) | YES |
 | Publication Committee | [PubComm](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Publication-Committee) | [Fabrizio Petrucci](https://github.com/fabriziopetrucci) | YES |
+| Steering Committee | [PubComm](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Steering-Committee) | [Fabrizio Petrucci](https://github.com/fabriziopetrucci) | YES |
 </td></tr></table>
