@@ -23,4 +23,4 @@ The chair of the SC is elected by the members and is in charge for X years (with
 ## Documentation
 **Documents**
 
-**Protected documentation** useful documentation that is "confidential" (for example: draft documents to be distributed to the collaboration when ready) can be found [HERE](https://github.com/CYGNUS-RD/WIKI-SC-protected/wiki/)
+**Protected documentation** useful documentation that is "confidential" (for example: draft documents to be distributed to the collaboration when ready) can be found [HERE](https://github.com/CYGNUS-RD/WIKI-SC-protected/wiki/Home)
