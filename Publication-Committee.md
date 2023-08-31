@@ -78,6 +78,24 @@ https://webaim.org/articles/visual/colorblind
 Proceedings writing is a good practice but we do not want consider it mandatory, of course the speaker must have a good reasons for this and the final decision will be taken inside the PC.
 In the normal case proceedings must be circulated inside the collaboration about 10 days before the deadline and all comments and suggestions must arrive to the speaker in 7 days, leaving 3 days to complete the work.
 
+## About Open Access Policy
+
+The CYGNO collaboration, being funded also via the INITIUM ERC grant, adopts an Open Access Policy which is compliant with ERC guidelines.
+
+Following what can be found in the ERC official pages ([here](https://ec.europa.eu/research/participants/data/ref/h2020/other/hi/oa-pilot/h2020-hi-erc-oa-guide_en.pdf)), there two viable solutions:
+
+_Beneficiaries select one of the two main routes towards open access to publications, both equally valid:_
+
+_1. Green open access (self-archiving): The published work or the final peer-reviewed manuscript that has been accepted for publication is made freely and openly accessible by the author, or a representative, in an online repository. Some publishers request that open access be granted only after an embargo period has elapsed._
+
+_2. Gold open access (open access publishing): The published work is made available in open access mode by the publisher immediately upon publication. The most common business model is based on one-off payments by authors (commonly called APCs – article processing charges – or BPCs – book processing charges). The costs of gold open access publications are eligible costs that can be charged against ERC grants, provided the costs are incurred during the duration of the project._
+
+There is though another note saying:
+
+_Beneficiaries must ensure open access to the deposited version of their publications via the chosen repository. Open access should be provided as soon as possible and in any case no later than six months after the official publication date._
+
+The embargo period of some journals is 12 months, so this is possibly a problem.
+
 
 ## Names of the detectors / experiments
 1. the _CYGNO-phase0 prototype_ **(LIME)**
