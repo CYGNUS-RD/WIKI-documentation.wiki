@@ -96,6 +96,15 @@ _Beneficiaries must ensure open access to the deposited version of their publica
 
 The embargo period of some journals is 12 months, so this is possibly a problem.
 
+A (hopefully growing) list of suitable free OA journals follows:
+1. The European Physical Journal C ([EPJC](https://www.springer.com/journal/10052))
+2. Proceeding of Science ([POS](https://pos.sissa.it))
+3. Journal of High Energy Physics ([JHEP](https://www.springer.com/journal/13130))
+
+List of journals with Green Open Access
+1. Journal of Instrumentation ([JINST](https://jinst.sissa.it/)) (embargo period 12 months, Transformative agreement with CRUI, meaning INFN and other Italian institutions)
+2. Measurement Science and Technology journal ([MST](https://iopscience.iop.org/journal/0957-0233)) (embargo period 12 months, Transformative agreement with CRUI, meaning INFN and other Italian institutions)
+3. Nuclear Instrument and Methods in Physics Research Section A ([NIMA](https://www.sciencedirect.com/journal/nuclear-instruments-and-methods-in-physics-research-section-a-accelerators-spectrometers-detectors-and-associated-equipment)) (embargo period 24 months, Transformative agreement with CRUI, meaning INFN and other Italian institutions)
 
 ## Names of the detectors / experiments
 1. the _CYGNO-phase0 prototype_ **(LIME)**
