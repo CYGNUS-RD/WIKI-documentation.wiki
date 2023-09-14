@@ -7,6 +7,7 @@
   * [Paper Submission Procedure](#Paper-Submission-Procedure)
   * [Conference Participation](#Conference-Participation)
   * [Conference Proceedings](#Conference-Proceedings)
+  * [About journals and Open Access](#About-Journals-and-Open-Access-Policy)
   * [Names of the detectors/experiments](#names-of-the-detectors--experiments)
   * [Experiment Phases timeline](#Experiment-Phases-timeline)
   * [Acknowledgments sentences](#Acknowledgments-sentences)
@@ -78,7 +79,7 @@ https://webaim.org/articles/visual/colorblind
 Proceedings writing is a good practice but we do not want consider it mandatory, of course the speaker must have a good reasons for this and the final decision will be taken inside the PC.
 In the normal case proceedings must be circulated inside the collaboration about 10 days before the deadline and all comments and suggestions must arrive to the speaker in 7 days, leaving 3 days to complete the work.
 
-## About Open Access Policy
+## About Journals and Open Access Policy
 
 The CYGNO collaboration, being funded also via the INITIUM ERC grant, adopts an Open Access Policy which is compliant with ERC guidelines.
 
