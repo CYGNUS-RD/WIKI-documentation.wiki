@@ -20,7 +20,7 @@ The chair of the SC is elected by the members and is in charge for X years (with
 
 ## Meetings
 Biweekly meetings are foreseen on Tuesdays at 14:30 Rome time.
-Indico SC meeting angendas [https://agenda.infn.it/category/1984/]
+[Indico SC meeting angendas](https://agenda.infn.it/category/1984/)
 
 ## Documentation
 **Documents**
