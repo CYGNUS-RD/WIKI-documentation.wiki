@@ -19,6 +19,8 @@ The chair of the SC is elected by the members and is in charge for X years (with
 **Current members:** F. Petrucci (chair as of July 2023), C. Monteiro, A. Messina, D. Pinci, E. Baracchini, G. Mazzitelli, G. Dho, G. D'Imperio, H. Lima, E. Kemp, N. Spooner, R. Nobrega
 
 ## Meetings
+Biweekly meetings are foreseen on Tuesdays at 14:30 Rome time.
+Indico SC meeting angendas [https://agenda.infn.it/category/1984/]
 
 ## Documentation
 **Documents**
