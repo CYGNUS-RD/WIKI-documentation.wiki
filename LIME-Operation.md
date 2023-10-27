@@ -4,12 +4,13 @@
 PAGE UNDER DEVELOPMENT - Draft version
 
 # Contents 
-  * [Useful Links](#Useful)
+  * [Useful Links](#Useful-Links)
 
 ***
 
 ## Useful Links:
-Agenda: https://agenda.infn.it/category/1149/
+[Agenda](https://agenda.infn.it/category/1149/)
+
 General meeting (Zoom): https://cern.zoom.us/j/4683126972
 GitHub: https://github.com/CYGNUS-RD
 Wiki: https://github.com/CYGNUS-RD/WIKI-documentation/wiki
