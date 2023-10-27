@@ -4,9 +4,7 @@
 PAGE UNDER DEVELOPMENT - Draft version
 
 # Contents 
-  * [Useful Links](#The-Steering-Committee)
-  * [Meetings](#Meetings)
-  * [Documentation](#Documentation)
+  * [Useful Links](#Useful)
 
 ***
 
