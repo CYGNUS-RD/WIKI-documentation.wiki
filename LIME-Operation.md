@@ -10,9 +10,7 @@ PAGE UNDER DEVELOPMENT - Draft version
 
 ## Useful Links:
 [Agenda](https://agenda.infn.it/category/1149/)
-
 [General meeting (Zoom)](https://cern.zoom.us/j/4683126972)
-
 [GitHub](https://github.com/CYGNUS-RD)
 
 [Wiki](https://github.com/CYGNUS-RD/WIKI-documentation/wiki)
@@ -29,13 +27,13 @@ PAGE UNDER DEVELOPMENT - Draft version
 
 [Reconstruction wiki](https://github.com/CYGNUS-RD/reconstruction/wiki/Central-Productions)
 
-— Aggiungere in questa wiki una pagina Operations in cui ci siano per lo meno:
 
-1) i vari link che ci sono già nella notice-board
-2) il link alla shift list
-3) una lista degli esperti di ciascun sottosistema (DAQ, gas, HV…) con i relativi contatti (indirizzo mail e telefono)
-4) una lista regolarmente aggiornata dei problemi noti e degli allarmi frequenti
-5) la lista degli IP delle macchine dei dispositivi
-6) un link alla pagina web da cui si può navigare dentro il DB MySQL
-7) qualsiasi altra cosa che lo shifter deve sapere o che possa far comodo agli esperti
+[Run 3 shift list](https://docs.google.com/spreadsheets/d/19SNxoH9F_K1jEaDCTlD8WVaUIhdHYTB7vu7Tv3ypAco/edit#gid=0)
+
+Useful things to add here:
+- a list of experts with mail and phone contacts would be extremely useful 
+- list of known problems, bugs, alarms and solutions
+- list of IP addresses of relevant machines
+- link to the MySQL DB
+
 
