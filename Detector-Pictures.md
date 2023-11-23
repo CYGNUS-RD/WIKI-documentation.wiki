@@ -12,9 +12,10 @@
 [fig3]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/FieldCageCoilsScheme_Cesidio.pdf
 [fig2]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/1000ms-136.PNG
 [fig1]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png
-
+[fig12]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/gas.png
 | *Figure* | *caption and notes* |
 | -------- | ------------------- |
+| [![][fig12]][fig12] | gas system for LIME @ LNGS November 2023 | 
 | [![][fig11]][fig11] | example of a nuclear recoil in LEMON | 
 | [![][fig10]][fig10] | LEMON drawings | 
 | [![][fig8]][fig8] | LEMON exposed to neutrons at FNG | 
