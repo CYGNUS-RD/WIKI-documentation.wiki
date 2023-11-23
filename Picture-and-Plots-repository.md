@@ -7,8 +7,8 @@ PAGE UNDER DEVELOPMENT - Draft version
 
 | Activity        | Wiki link | Main editor |
 | --------------- | --------- | -----------:|
-| Detector pictures    | [Physics Case](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Detector-Pictures)          |  |
-| Physics plots | [Detector General](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Physiscs-plots)          | Elisabetta Baracchini |
-| Analysis plots     | [Integration](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Analysis-plots)          | Giorgio Dho |
+| Detector pictures    | [DetPict](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Detector-Pictures)          |  |
+| Physics plots | [Physics](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Physiscs-plots)          | Elisabetta Baracchini |
+| Analysis plots     | [Analysis](https://github.com/CYGNUS-RD/WIKI-documentation/wiki/Analysis-plots)          | Giorgio Dho |
 </td></tr></table>
 
