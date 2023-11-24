@@ -14,6 +14,7 @@
 [fig12]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/gas.png
 [fig13]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/gas2.png
 
+| <img width=200/> | <img width=200/> |
 | *Figure* | *caption and notes* |
 | -------- | ------------------- |
 | [![][fig12]][fig12] | gas system for LIME @ LNGS - November 2023 | 
