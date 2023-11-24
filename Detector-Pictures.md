@@ -1,3 +1,18 @@
+<style>
+table th:first-of-type {
+    width: 10%;
+}
+table th:nth-of-type(2) {
+    width: 10%;
+}
+table th:nth-of-type(3) {
+    width: 50%;
+}
+table th:nth-of-type(4) {
+    width: 30%;
+}
+</style>
+
 ***
  * [How to add images or plots](#HowTo) <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon"> 
 ***
@@ -13,21 +28,6 @@
 [fig2]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/
 [fig12]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/gas.png
 [fig13]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/gas2.png
-
-<style>
-table th:first-of-type {
-    width: 10%;
-}
-table th:nth-of-type(2) {
-    width: 10%;
-}
-table th:nth-of-type(3) {
-    width: 50%;
-}
-table th:nth-of-type(4) {
-    width: 30%;
-}
-</style>
 
 | <img width=200/> | <img width=200/> |
 | *Figure* | *caption and notes* |
