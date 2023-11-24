@@ -2,27 +2,28 @@
  * [How to add images or plots](#HowTo) <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon"> 
 ***
 
-[fig11]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LEMON_Figures/rinc.png
-[fig10]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LEMON_Figures/lemon.png
-[fig8]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LEMON_Figures/I1Run811_Fe.png
-[fig7]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LEMON_Figures/I1Run806_Fe.png
-[fig6]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LEMON_Figures/I1Run804_Fe.png
-[fig5]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/cathode.jpeg
-[fig4]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/Lime_with_tags.jpg
-[fig3]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/FieldCageCoilsScheme_Cesidio.pdf
-[fig2]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/1000ms-136.PNG
-[fig1]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/digitization_MC/digitization_MC_image.png
+[fig11]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/tanks06.jpg
+[fig10]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/tanks08.jpg
+[fig8]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/tanks07.jpg
+[fig7]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/tanks02.jpg
+[fig6]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/HallF.jpg
+[fig5]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/
+[fig4]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/
+[fig3]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/
+[fig2]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/
 [fig12]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/gas.png
+[fig13]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/gas2.png
 
 | *Figure* | *caption and notes* |
 | -------- | ------------------- |
-| [![][fig12]][fig12] | gas system for LIME @ LNGS November 2023 | 
-| [![][fig11]][fig11] | example of a nuclear recoil in LEMON | 
-| [![][fig10]][fig10] | LEMON drawings | 
-| [![][fig8]][fig8] | LEMON exposed to neutrons at FNG | 
-| [![][fig7]][fig7] | LEMON exposed to neutrons at FNG | 
-| [![][fig6]][fig6] | LEMON exposed to neutrons at FNG | 
-| [![][fig5]][fig5] | example of a *jpeg* image (jpeg file stored on GitHub) | 
+| [![][fig12]][fig12] | gas system for LIME @ LNGS - November 2023 | 
+| [![][fig13]][fig13] | gas system for LIME @ LNGS - November 2023 | 
+| [![][fig11]][fig11] | assembly the water shielding for LIME @ LNGS - November 2023 | 
+| [![][fig10]][fig10] | assembly the water shielding for LIME @ LNGS - November 2023 | 
+| [![][fig8]][fig8] | assembly the water shielding for LIME @ LNGS - November 2023 | 
+| [![][fig7]][fig7] | assembly the water shielding for LIME @ LNGS - November 2023 | 
+| [![][fig6]][fig6] | Hall F @ LNGS - November 2023 | 
+
 | [![][fig4]][fig4] | example of a *jpg* schematic drawing (jpg file stored on GitHub) | 
 | [![][fig3]][fig3] | example of a *pdf* schematic drawing (pdf file stored on GitHub) *PDF files DO NOT WORK*| 
 | [![][fig2]][fig2] | example of a *png* image from lime (png file stored on GitHub) | 
