@@ -13,6 +13,8 @@
 [fig2]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/
 [fig12]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/gas.png
 [fig13]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/gas2.png  
+[fig14]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/CYGNO-04/FCPritendCicuit.png  
+[fig15]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/CYGNO-04/GEM50_80.2.jpg 
 
 | *Figure* | *caption and notes* |
 | -------- | ------------------- |
@@ -23,6 +25,8 @@
 | [![][fig8]][fig8] | assembly the water shielding for LIME @ LNGS - November 2023 | 
 | [![][fig7]][fig7] | assembly the water shielding for LIME @ LNGS - November 2023 | 
 | [![][fig6]][fig6] | Hall F @ LNGS - November 2023 | 
+| [![][fig14]][fig14] | FC printed circuit - November 2023 | 
+| [![][fig15]][fig15] | GEM 50x80 cm2 - November 2023 | 
 |||
 || &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 
