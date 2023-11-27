@@ -6,6 +6,9 @@
   * [Experts Contacts](#Expert-Contacts)
   * [Relevant IP addresses](#Relevant-IP)
   * [List of known problems and solutions](#Problems-Solutions)
+    * [Boards in error](#Q1)
+    * [MIDAS freezed in a transition](#Q2)
+    * [SCS3000 not communicating](#Q3)
 
 ***
 
@@ -53,6 +56,64 @@
 
 ## List of known problems and solutions
 <a name="Problems-Solutions"></a>
-**Work In Progress**
 
+### Q1. Boards in error:
+<a name="Q1"></a>
+**Symtoms**:
+* Warning on the Messages page in the MIDAS control panel the saing `Errors during Digitizer Initialization, board number 0.` and/or `Errors during Digitizer Initialization, board number 1.` whenever the `cygnus_daq` process is restarted.
+* It happened after a crash of the `cygnus_daq` process. A crash of the `cygnus_daq` process is usually (but not always) caused by a `dcamwait_timeout` warning, visible in the Messages page in the MIDAS control panel. 
 
+**Fixing procedure**:
+Following the order:
+0. Stop the sequencer or any pending transition. If the "Stopping run" transition is hanged, see [Q2](#Q2).
+1. Restart the `cygnus_daq` (boards will give an error message, just ignore it for now) from the MIDAS Programs page.
+2. Start manually a run in the MIDAS Status page by clicking the "Start" button, and by specifying the following parameters when asked:
+    * `Write data`: no
+    * `Run description`: test
+    * `Exposure`: leave unchanged
+    * `Freerunning`: no
+    * `MaxEvents`: -1
+    * `Pedestal`: no
+    * `pmt_acquisition`: yes
+    * `run_type`: -1
+    * `source_type`: leave unchanged
+    * `source_position`: leave unchanged
+3. After 10 seconds, stop manually the run in the MIDAS Status page by clicking the "Stop" button.
+4. Stop and restart `cygnus_daq`.
+5. If the procedure is successfull (no `Errors during Digitizer Initialization [...]` message on the MIDAS Messages page after the restart), write on the Discord `#shifters` channel "<< Boards in errors. Fixed with the standard procedure. >>"
+6. If the procedure is not successfull, call the DAQ expert on shift.
+
+### Q2. MIDAS freezed in a transition:
+<a name="Q2"></a>
+**Symptoms**:
+* In the MIDAS Status page and the MIDAS Transitions page, the Run status is "Stopping run..." or "Starting run..." for more than 1 minute.
+
+**Fixing procedure**:
+Following the order:
+0. Try stopping the run and the sequencer from the MIDAS Status and Sequencer page, respectively: if it works skip the next points and, go to point 9.
+1. Access the DAQ machine via ssh.
+2. `cd daq/online/`
+3. `./kill_daq.sh` (after this command the MIDAS control page will be unresponsive)
+4. `./start_daq.sh`
+5. Go to the MIDAS Status page and stop the run if not already stopped.
+6. Go to the MIDAS Sequencer page and stop the sequence if not already stopped.
+7. Go the MIDAS Programs page and restart all the "red" processes. We expect only the `cygnus_daq` and the `SC Frontend` processes to be "red" at this point: if you notice any other "red" process restart it and communicate it on the Discord #shifters channel.
+8. Restart the sequence from the MIDAS Sequencer page and wait for a couple of runs to be collected.
+9. If the procedure is successfull (the data taking flow is regular), write on the Discord `#shifters` channel "<< MIDAS freezed in a transition. Fixed with the standard procedure. >>"
+10. If the procedure is not successfull, call the DAQ expert on shift.
+
+### Q3. SCS3000 not communicating:
+<a name="Q3"></a>
+**Syntoms**
+* WARNING message from the daq-bot on the Discord `#shifters` channels saying:
+```WARNING: GasSystemController not communicating in the last xxx s!```
+* In the MIDAS History page, click the "Pressure" history: the `Atm. Pressure` and `LIME Pressure (ext.)` readouts are appear constant or missing.
+
+**Fixing Procedure**
+Following the order:
+1. Write on the Discord `#shifters` channel "<< SCS not communicating. Waiting for the communication to be restored.>>"
+2. Wait at least 1h for the communication to be automatically restored. As this happens, the "Pressure" history plots should restart showing meaningful readouts for the `Atm. Pressure` and `LIME Pressure (ext.)`.
+3. If the communication is restored within 1h, write on the Discord `#shifters` channel "<< SCS communication restored now. >>"
+4. If the communication is not restored within 1h, call the Gas System expert on shift.
+
+**WORK IN PROGRESS**
