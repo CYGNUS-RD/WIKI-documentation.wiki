@@ -2,6 +2,8 @@
  * [How to add images or plots](#HowTo) <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon"> 
 ***
 
+prova variabile [fig111]
+
 [fig11]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/tanks06.jpg
 [fig10]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/tanks08.jpg
 [fig8]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/tanks07.jpg
@@ -13,10 +15,13 @@
 [fig2]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/
 [fig12]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/gas.png
 [fig13]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/gas2.png
+[fig111]: <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon">
 
 | *Figure* | *caption and notes* |
 | -------- | ------------------- |
 | [![][fig12]][fig12] | gas system for LIME @ LNGS - November 2023 | 
+| <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon"> | prova |
+| fig111 | prova2 | 
 | [![][fig13]][fig13] | gas system for LIME @ LNGS - November 2023 | 
 | [![][fig11]][fig11] | assembly the water shielding for LIME @ LNGS - November 2023 | 
 | [![][fig10]][fig10] | assembly the water shielding for LIME @ LNGS - November 2023 | 
