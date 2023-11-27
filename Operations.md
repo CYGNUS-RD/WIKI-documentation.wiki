@@ -51,7 +51,7 @@
 * DAQ LNGS: 172.18.9.72
 * DAQ LNF: spaip.lnf.infn.it (port 9023)
 
-## IP addresses of relevant machines
+## List of known problems and solutions
 <a name="Problems-Solutions"></a>
 **Work In Progress**
 
