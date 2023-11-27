@@ -15,6 +15,7 @@
 [fig13]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/gas2.png  
 [fig14]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/CYGNO-04/FCPritendCicuit.png  
 [fig15]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/CYGNO-04/GEM50_80.jpg 
+[fig16]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/CYGNO-04/GEM50_80.2.jpg 
 
 | *Figure* | *caption and notes* |
 | -------- | ------------------- |
@@ -27,6 +28,7 @@
 | [![][fig6]][fig6] | Hall F @ LNGS - November 2023 | 
 | [![][fig14]][fig14] | FC printed circuit - November 2023 | 
 | [![][fig15]][fig15] | GEM 50x80 cm2 - November 2023 | 
+| [![][fig16]][fig16] | GEM 50x80 cm2 - November 2023 | 
 |||
 || &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 
