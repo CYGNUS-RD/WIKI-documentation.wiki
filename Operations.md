@@ -60,11 +60,14 @@
 ### Q1. Boards in error:
 <a name="Q1"></a>
 **Symtoms**:
+
 * Warning on the Messages page in the MIDAS control panel the saing `Errors during Digitizer Initialization, board number 0.` and/or `Errors during Digitizer Initialization, board number 1.` whenever the `cygnus_daq` process is restarted.
 * It happened after a crash of the `cygnus_daq` process. A crash of the `cygnus_daq` process is usually (but not always) caused by a `dcamwait_timeout` warning, visible in the Messages page in the MIDAS control panel. 
 
 **Fixing procedure**:
+
 Following the order:
+
 0. Stop the sequencer or any pending transition. If the "Stopping run" transition is hanged, see [Q2](#Q2).
 1. Restart the `cygnus_daq` (boards will give an error message, just ignore it for now) from the MIDAS Programs page.
 2. Start manually a run in the MIDAS Status page by clicking the "Start" button, and by specifying the following parameters when asked:
@@ -85,11 +88,15 @@ Following the order:
 
 ### Q2. MIDAS freezed in a transition:
 <a name="Q2"></a>
+
 **Symptoms**:
+
 * In the MIDAS Status page and the MIDAS Transitions page, the Run status is "Stopping run..." or "Starting run..." for more than 1 minute.
 
 **Fixing procedure**:
+
 Following the order:
+
 0. Try stopping the run and the sequencer from the MIDAS Status and Sequencer page, respectively: if it works skip the next points and, go to point 9.
 1. Access the DAQ machine via ssh.
 2. `cd daq/online/`
@@ -104,13 +111,17 @@ Following the order:
 
 ### Q3. SCS3000 not communicating:
 <a name="Q3"></a>
+
 **Syntoms**
+
 * WARNING message from the daq-bot on the Discord `#shifters` channels saying:
 ```WARNING: GasSystemController not communicating in the last xxx s!```
 * In the MIDAS History page, click the "Pressure" history: the `Atm. Pressure` and `LIME Pressure (ext.)` readouts are appear constant or missing.
 
 **Fixing Procedure**
+
 Following the order:
+
 1. Write on the Discord `#shifters` channel "<< SCS not communicating. Waiting for the communication to be restored.>>"
 2. Wait at least 1h for the communication to be automatically restored. As this happens, the "Pressure" history plots should restart showing meaningful readouts for the `Atm. Pressure` and `LIME Pressure (ext.)`.
 3. If the communication is restored within 1h, write on the Discord `#shifters` channel "<< SCS communication restored now. >>"
