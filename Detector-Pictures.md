@@ -24,7 +24,7 @@ prova variabile [fig111] [![][fig111]][fig111]
 | *Figure* | *caption and notes* |
 | -------- | ------------------- |
 | [![][fig12]][https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/LIME_Figures/gas.png] | gas system for LIME @ LNGS - November 2023 | 
-| <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon"> | [link](https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png) prova |
+| <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon"> | [link]([fig111]) prova |
 | [<img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon">][pippo] | prova2 | 
 | [![][fig13]][fig13] | gas system for LIME @ LNGS - November 2023 | 
 | [![][fig11]][fig11] | assembly the water shielding for LIME @ LNGS - November 2023 | 
