@@ -16,6 +16,11 @@
 [fig14]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/CYGNO-04/FCPritendCicuit.png  
 [fig15]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/CYGNO-04/GEM50_80.jpg 
 [fig16]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/CYGNO-04/GEM50_80.2.jpg 
+[fig17]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/GIN/GINFC1.2.jpg 
+[fig18]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/GIN/GINFC1.jpg 
+[fig19]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/GIN/GINFC2.1.jpg 
+[fig20]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/GIN/GINFC2.jpg 
+[fig21]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/GIN/GINFC1.1.jpg 
 
 | *Figure* | *caption and notes* |
 | -------- | ------------------- |
@@ -29,6 +34,11 @@
 | [![][fig14]][fig14] | FC printed circuit - November 2023 | 
 | [![][fig15]][fig15] | GEM 50x80 cm2 - November 2023 | 
 | [![][fig16]][fig16] | GEM 50x80 cm2 - November 2023 | 
+| [![][fig17]][fig17] | GIN | 
+| [![][fig18]][fig18] | GIN | 
+| [![][fig19]][fig19] | GIN | 
+| [![][fig20]][fig20] | GIN |
+| [![][fig21]][fig21] | GIN |  
 |||
 || &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 
