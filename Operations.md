@@ -9,6 +9,7 @@
     * [Boards in error](#Q1)
     * [MIDAS freezed in a transition](#Q2)
     * [SCS3000 not communicating](#Q3)
+    * [GasController is dead](#Q4)
 
 ***
 
@@ -104,7 +105,7 @@ Following the order:
 4. `./start_daq.sh`
 5. Go to the MIDAS Status page and stop the run if not already stopped.
 6. Go to the MIDAS Sequencer page and stop the sequence if not already stopped.
-7. Go the MIDAS Programs page and restart all the "red" processes. We expect only the `cygnus_daq` and the `SC Frontend` processes to be "red" at this point: if you notice any other "red" process restart it and communicate it on the Discord #shifters channel.
+7. Go the MIDAS Programs page and restart all the "red" processes. We expect only the `cygnus_daq` and the `SC Frontend` processes to be "red" at this point: if you notice any other "red" process restart it and communicate it on the Discord `#shifters` channel.
 8. Restart the sequence from the MIDAS Sequencer page and wait for a couple of runs to be collected.
 9. If the procedure is successfull (the data taking flow is regular), write on the Discord `#shifters` channel "<< MIDAS freezed in a transition. Fixed with the standard procedure. >>"
 10. If the procedure is not successfull, call the DAQ expert on shift.
@@ -126,5 +127,23 @@ Following the order:
 2. Wait at least 1h for the communication to be automatically restored. As this happens, the "Pressure" history plots should restart showing meaningful readouts for the `Atm. Pressure` and `LIME Pressure (ext.)`.
 3. If the communication is restored within 1h, write on the Discord `#shifters` channel "<< SCS communication restored now. >>"
 4. If the communication is not restored within 1h, call the Gas System expert on shift.
+
+### Q4. GasController is dead:
+<a name="Q4"></a>
+
+**Syntoms**
+
+* GasController Alarm in MIDAS
+
+**Fixing Procedure**
+
+Following the order:
+
+1. Access the DAQ machine via ssh.
+2. `screen -r gasController`
+3. Check if the process is running or not. If it's not running, run `python3 /home/standard/daq/online/dev/gasController.py >>  /home/standard/daq/online/log/GC_20230502.log  2>&1`. If otherwise it is still running, call the DAQ expert on shift.
+4. To exit the screen shell, type `CTRL+a` followed by `d`
+5. Write on the Discord `#shifters` channel "<< GasController crashed. Restarted now. >>"
+
 
 **WORK IN PROGRESS**
