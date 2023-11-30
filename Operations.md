@@ -98,7 +98,7 @@ Following the order:
 
 Following the order:
 
-0. Try stopping the run and the sequencer from the MIDAS Status and Sequencer page, respectively: if it works skip the next points and, go to point 9.
+0. Try stopping the run and the sequencer from the MIDAS Status and Sequencer page, respectively: if it works skip the next points and go to point 9.
 1. Access the DAQ machine via ssh.
 2. `cd daq/online/`
 3. `./kill_daq.sh` (after this command the MIDAS control page will be unresponsive)
@@ -117,7 +117,7 @@ Following the order:
 
 * WARNING message from the daq-bot on the Discord `#shifters` channels saying:
 ```WARNING: GasSystemController not communicating in the last xxx s!```
-* In the MIDAS History page, click the "Pressure" history: the `Atm. Pressure` and `LIME Pressure (ext.)` readouts are appear constant or missing.
+* In the MIDAS History page, click the "Pressure" history: the `Atm. Pressure` and `LIME Pressure (ext.)` readouts appear constant or missing.
 
 **Fixing Procedure**
 
