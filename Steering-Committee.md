@@ -16,7 +16,7 @@ PAGE UNDER DEVELOPMENT - Draft version
 **Composition:** The Steering Committee (SC) is formed by the coordinators of the official Working Groups in the CYGNO organisation plus one representative per institution (the LR or a person the LR indicates) plus the Spokesperson(s).
 The chair of the SC is elected by the members and is in charge for X years (with the possibility of a second round?). 
 
-**Current members:** F. Petrucci (chair as of July 2023), C. Monteiro, A. Messina, D. Pinci, E. Baracchini, G. Mazzitelli, G. Dho, G. D'Imperio, H. Lima, E. Kemp, N. Spooner, R. Nobrega
+**Current members:** E. Baracchini, G. Dho, G. D'Imperio, E. Kemp, H. Lima, G. Mazzitelli, A. Messina, C. Monteiro, F. Petrucci (chair as of July 2023), S. Piacentini, D. Pinci, R. Nobrega, N. Spooner.
 
 ## Meetings
 Biweekly meetings are foreseen on Tuesdays at 14:30 Rome time.
