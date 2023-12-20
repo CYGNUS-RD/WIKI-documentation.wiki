@@ -10,6 +10,6 @@ From the study of the response of not-collimated 55Fe source spots (runs 34908-3
 > sc_integral_corr = sc_integral/corr;
 
 
-![image](![](https://github.com/CYGNUS-RD/WIKI-documentation/assets/65357406/d60f9301-de71-4b9e-9350-8d9b604f4ed2))
+![](https://github.com/CYGNUS-RD/WIKI-documentation/assets/65357406/d60f9301-de71-4b9e-9350-8d9b604f4ed2)
 
 ***
