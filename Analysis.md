@@ -9,7 +9,6 @@ From the study of the response of not-collimated 55Fe source spots (runs 34908-3
 > float corr = hman->GetBinContent((int)(0.125(2304-sc_ymean[jSc])), (int)(0.125(2304-sc_xmean[jSc])));
 > sc_integral_corr = sc_integral/corr;
 
-
-![map-final](https://github.com/CYGNUS-RD/WIKI-documentation/assets/65357406/8d391974-dcc4-4fc8-a3c8-c13b2b1ad27a)
+![map-final](https://github.com/CYGNUS-RD/WIKI-documentation/assets/65357406/35d97f35-025b-41e0-b74d-ed1fc1c07109)
 
 ***
