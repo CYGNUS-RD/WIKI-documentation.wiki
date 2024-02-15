@@ -2,13 +2,13 @@
 Page maintained by: xxx?
 
 ***
-## XY Correction Map
+## XY Correction Map (after re-reco)
 From the study of the response of not-collimated 55Fe source spots (runs 34908-35169) a post-reco correction map was obtained to equalise the response of LIME. You can download the [rootfile](https://cernbox.cern.ch/index.php/s/qYVAUPukGpPUk00) and use the **hman** histogram to correct the value of sc_integral by using (Root-like instructions):
 
 
 > float corr = hman->GetBinContent((int)(0.125(2304-sc_ymean[jSc])), (int)(0.125(2304-sc_xmean[jSc])));
 > sc_integral_corr = sc_integral/corr;
 
-![map-final](https://github.com/CYGNUS-RD/WIKI-documentation/assets/65357406/35d97f35-025b-41e0-b74d-ed1fc1c07109)
 
 ***
+
