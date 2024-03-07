@@ -84,3 +84,34 @@ The list of all runs taken in last years is [here](https://docs.google.com/sprea
 **light condition**
 - _dark in lab_ means that all lights in lab were off and the doors closed;
 
+
+
+
+## Underground Data Tackings
+The list of all runs taken in last years is [here](https://grafana.cygno.cloud.infn.it/d/0IJlriT4k/list-of-runs?orgId=1)
+
+**waveforms meaning**:
+
+- ch 0: trigger, for timing purpose;
+- ch1-ch4: PMTs. PMT1 is up-left and then they go clockwise;
+- ch5-ch7: the GEMs. From the closest to the gas volume to the closest to the camera. All GEM signals were amplified by a nominal factor of 10.
+
+**PMT HV supply**:
+- the HV values used for the supply of the 4 PMTs are written in columns (AB-AE);
+- they usually are: 772V, 772V, 800V, 772V.
+
+**trigger logic**:
+- the logic level indicates the minimum number of discriminated channels requested by the coincidence (from Logic Level 1 = "at least 1 PMT over-threshold" to Logic Level 4 = "all the 4 PMT over-threshold");
+- standard runs were taken with Logic Level 2;
+- 2 mV threshold was set;
+
+**source positions**:
+- step 1 = 5 cm far from the GEM;
+- step 2 = 15 cm far from the GEM;
+- step 3 = 25 cm far from the GEM;
+- step 4 = 35 cm far from the GEM;
+- step 5 = 46.5 cm far from the GEM;
+
+**sensor cooling**
+-  sensor was always _water cooled_ at a temperature of about -20 C;
+
