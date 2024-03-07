@@ -94,7 +94,7 @@ The list of all runs taken in last years is [here](https://grafana.cygno.cloud.i
 
 - ch 0: trigger, for timing purpose;
 - ch1-ch4: PMTs. PMT1 is up-left and then they go clockwise;
-- ch5-ch7: the GEMs. From the closest to the gas volume to the closest to the camera. All GEM signals were amplified by a nominal factor of 10.
+- ch5-ch7: the GEMs. From the closest to the gas volume to the closest to the camera. All GEM signals were amplified by a nominal factor of 10. [Amplifier datasheet](https://cernbox.cern.ch/index.php/s/cn327XwS3j0M0CU)
 
 **PMT HV supply**:
 - the HV values used for the supply of the 4 PMTs are written in columns (AB-AE);
