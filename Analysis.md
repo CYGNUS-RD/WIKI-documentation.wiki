@@ -30,7 +30,7 @@ From the study of the behavior the the LY30 variable w.r.t. the 55Fe peak (when 
 
 ![correction-values](https://github.com/CYGNUS-RD/WIKI-documentation/assets/65357406/62c202e2-ed17-4366-91d9-e9e3075dc82a)
 
-You can download the [csv-table](https://cernbox.cern.ch/index.php/s/7VScdmW06UgBBHK) and then for each run (as indicated on the first column) evaluate sc_integral_corr = sc_integral * 1e4/corr where "corr" is the value on the third column. This sc_integral_corr should not be used to evaluate the energy densities (e.g. sc_integral/sc_nhits). For those, is better to still use the raw sc_integral.
+You can download the [csv-table](https://cernbox.cern.ch/index.php/s/7VScdmW06UgBBHK) and then for each run (as indicated on the first column) evaluate sc_integral_corr = sc_integral * 1e4/corr where "corr" is the value on the third column. This sc_integral_corr should not be used to evaluate the energy densities (e.g. sc_integral/sc_nhits). For those, it is better to still use the raw sc_integral.
 More details on the slides from Rita A. [here](https://cernbox.cern.ch/index.php/s/OJPU5rFGcZvt9V5)
 
 
