@@ -25,3 +25,11 @@ From the study of the response of not-collimated 55Fe source spots (runs 34908-3
 
 ***
 
+## LY equalization table for RUN3 (after re-reco)
+From the study of the behavior the the LY30 variable w.r.t. the 55Fe peak (when available) an average LY value was evaluated for every runs of RUN3. 
+
+
+
+You can download the [csv-table](https://cernbox.cern.ch/index.php/s/7VScdmW06UgBBHK) and then for each run (as indicated on the first column) evaluate sc_integral_corr = sc_integral * 1e4/corr where "corr" is the value on the third column. This sc_integral_corr should not be used to evaluate the energy densities (e.g. sc_integral/sc_nhits). For those, is better to still use the raw sc_integral.
+
+
