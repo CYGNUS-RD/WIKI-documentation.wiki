@@ -2,10 +2,13 @@
 <img src="https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/cygno.png" align="right" width="200" alt="Project icon">
 
 # Contents 
-  * [Useful Links](#Useful-Links)
+  * [Useful Links and information](#Useful-Links)
     * [General](#Useful-Links-General)
     * [History of data acquisition](#Useful-Links-History)
     * [LIME](#Useful-Links-LIME)
+        * [LIME instructions](#Useful-Links-LIME-instructions)
+        * [Shift booking](#Useful-Links-LIME-shifters)
+        * [Stepper motor positions](#Useful-Links-LIME-steppermotor)
     * [RUN5 "good" run list](#Useful-Links-RUN5)
   * [Experts Contacts](#Expert-Contacts)
   * [Relevant IP addresses](#Relevant-IP)
@@ -39,8 +42,23 @@ Page maintained by: Stefano Piacentini
     
 <a name="Useful-Links-LIME"></a>
 * LIME:
+    <a name="Useful-Links-LIME-instructions"></a>
     * [LIME instructions](https://docs.google.com/presentation/d/1QnIPXbN3lE8CSkwTv9asPB7hGwgnsgvMC1CWIcbEF0w/edit?usp=sharing)
+    <a name="Useful-Links-LIME-shifters"></a>
     * [Shift booking](https://docs.google.com/spreadsheets/d/19SNxoH9F_K1jEaDCTlD8WVaUIhdHYTB7vu7Tv3ypAco/edit?usp=sharing)
+    <a name="Useful-Links-LIME-steppermotor"></a>
+    * Stepper motor positions:
+    | `source_position`        | stepper motor units | Distance from GEMs [cm] |
+    | :--------: | :---------: | :-----------:|
+    | 3.5 | 60 | 4.76 |
+    | 7 | 125 | 9.92 |
+    | 10.5 | 190 | 15.1 |
+    | 14 | 253 | 20.1 |
+    | 17.5 | 316 | 25.1 |
+    | 21 | 379 | 30.1 |
+    | 24.5 | 442 | 35.1 |
+    | 28.5 | 502 | 39.8 |
+    | 32.5 | 591 | 46.9 |
     
 <a name="Useful-Links-RUN5"></a>
 * RUN5 "good" run list:
