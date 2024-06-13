@@ -19,11 +19,11 @@
 Page maintained by: Stefano Piacentini
 ***
 
-## Useful Links
 <a name="Useful-Links"></a>
+## Useful Links
 
-* General:
 <a name="Useful-Links-General"></a>
+* General:
     * [Link to join the Discord Server](https://discord.gg/vu5xECye2A)
     * [Agenda](https://agenda.infn.it/category/1149/)
     * [General meeting (Zoom)](https://cern.zoom.us/j/4683126972)
@@ -31,27 +31,27 @@ Page maintained by: Stefano Piacentini
     * [Wiki](https://github.com/CYGNUS-RD/WIKI-documentation/wiki)
     * [Grafana web tool](https://grafana.cygno.cloud.infn.it/)
     
-* History of data acquisition:
 <a name="Useful-Links-History"></a>
+* History of data acquisition:
     * [CYGNO Data-Logbook](https://docs.google.com/spreadsheets/d/1y7KhjmAxXEgcvzMv9v3c0u9ivZVylWp7Z_pY3zyL9F8/edit?usp=sharing)
     * [SQL database of the LNGS data](https://grafana.cygno.cloud.infn.it/d/0IJlriT4k/list-of-runs?orgId=1&refresh=5s)
     * [Reconstruction wiki](https://github.com/CYGNUS-RD/reconstruction/wiki/Central-Productions)
-
-* LIME:
+    
 <a name="Useful-Links-LIME"></a>
+* LIME:
     * [LIME instructions](https://docs.google.com/presentation/d/1QnIPXbN3lE8CSkwTv9asPB7hGwgnsgvMC1CWIcbEF0w/edit?usp=sharing)
     * [Shift booking](https://docs.google.com/spreadsheets/d/19SNxoH9F_K1jEaDCTlD8WVaUIhdHYTB7vu7Tv3ypAco/edit?usp=sharing)
     
-* RUN5 "good" run list:
 <a name="Useful-Links-RUN5"></a>
+* RUN5 "good" run list:
     * [Last update: 13/06/2024](https://drive.google.com/file/d/1U5Q4Z9maIgLoIKAN8LNhshazK_eaMaKF/view?usp=share_link)
     * The above `.csv` file contains, for each RUN5 run, a flag which is equal to `1` if the run can be considered as "good" for the analysis, and it is equal to `0` if:
         * the run is a pedestal
         * the run is a calibration run
         * the run has parameters (humidity and pressure) outside the good-operation range
 
-## Experts Contacts
 <a name="Expert-Contacts"></a>
+## Experts Contacts
 
 * Stefano Piacentini [DAQ]
     - Email: stefano.piacentini@uniroma1.it
@@ -72,17 +72,17 @@ Page maintained by: Stefano Piacentini
     - Email: giorgio.dho@gssi.it
     - Discord: `Giorgio Dho`
     
-## IP addresses of relevant machines
 <a name="Relevant-IP"></a>
+## IP addresses of relevant machines
 
 * DAQ LNGS: 172.18.9.72
 * DAQ LNF: spaip.lnf.infn.it (port 9023)
 
-## List of known problems and solutions
 <a name="Problems-Solutions"></a>
+## List of known problems and solutions
 
-### Q1. Boards in error:
 <a name="Q1"></a>
+### Q1. Boards in error:
 **Symtoms**:
 
 * Warning on the Messages page in the MIDAS control panel the saing `Errors during Digitizer Initialization, board number 0.` and/or `Errors during Digitizer Initialization, board number 1.` whenever the `cygnus_daq` process is restarted.
@@ -110,8 +110,8 @@ Following the order:
 5. If the procedure is successfull (no `Errors during Digitizer Initialization [...]` message on the MIDAS Messages page after the restart), write on the Discord `#shifters` channel "<< Boards in errors. Fixed with the standard procedure. >>"
 6. If the procedure is not successfull, call the DAQ expert on shift.
 
-### Q2. MIDAS freezed in a transition:
 <a name="Q2"></a>
+### Q2. MIDAS freezed in a transition:
 
 **Symptoms**:
 
@@ -133,8 +133,8 @@ Following the order:
 9. If the procedure is successfull (the data taking flow is regular), write on the Discord `#shifters` channel "<< MIDAS freezed in a transition. Fixed with the standard procedure. >>"
 10. If the procedure is not successfull, call the DAQ expert on shift.
 
-### Q3. SCS3000 not communicating:
 <a name="Q3"></a>
+### Q3. SCS3000 not communicating:
 
 **Syntoms**
 
@@ -151,8 +151,8 @@ Following the order:
 3. If the communication is restored within 1h, write on the Discord `#shifters` channel "<< SCS communication restored now. >>"
 4. If the communication is not restored within 1h, call the Gas System expert on shift.
 
-### Q4. Motor stucked in `End stop  is triggered`:
 <a name="Q4"></a>
+### Q4. Motor stucked in `End stop  is triggered`:
 
 **Syntoms**
 
