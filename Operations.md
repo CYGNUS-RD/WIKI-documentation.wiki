@@ -48,6 +48,7 @@ Page maintained by: Stefano Piacentini
     * [Shift booking](https://docs.google.com/spreadsheets/d/19SNxoH9F_K1jEaDCTlD8WVaUIhdHYTB7vu7Tv3ypAco/edit?usp=sharing)
     <a name="Useful-Links-LIME-steppermotor"></a>
     * Stepper motor positions:
+
     | `source_position`        | stepper motor units | Distance from GEMs [cm] |
     | :--------: | :---------: | :-----------:|
     | 3.5 | 60 | 4.76 |
