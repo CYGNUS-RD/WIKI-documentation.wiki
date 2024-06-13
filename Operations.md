@@ -49,17 +49,17 @@ Page maintained by: Stefano Piacentini
     <a name="Useful-Links-LIME-steppermotor"></a>
     * Stepper motor positions:
 
-    | `source_position`        | stepper motor units | Distance from GEMs [cm] |
-    | :--------: | :---------: | :-----------:|
-    | 3.5 | 60 | 4.76 |
-    | 7 | 125 | 9.92 |
-    | 10.5 | 190 | 15.1 |
-    | 14 | 253 | 20.1 |
-    | 17.5 | 316 | 25.1 |
-    | 21 | 379 | 30.1 |
-    | 24.5 | 442 | 35.1 |
-    | 28.5 | 502 | 39.8 |
-    | 32.5 | 591 | 46.9 |
+| `source_position`        | stepper motor units | Distance from GEMs [cm] |
+| :--------: | :---------: | :-----------:|
+| 3.5 | 60 | 4.76 |
+| 7 | 125 | 9.92 |
+| 10.5 | 190 | 15.1 |
+| 14 | 253 | 20.1 |
+| 17.5 | 316 | 25.1 |
+| 21 | 379 | 30.1 |
+| 24.5 | 442 | 35.1 |
+| 28.5 | 502 | 39.8 |
+| 32.5 | 591 | 46.9 |
     
 <a name="Useful-Links-RUN5"></a>
 * RUN5 "good" run list:
