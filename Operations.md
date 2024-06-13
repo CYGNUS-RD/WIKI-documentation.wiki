@@ -11,6 +11,8 @@
     * [SCS3000 not communicating](#Q3)
     * [Motor stucked in `End stop  is triggered`](#Q4)
 
+
+Page maintained by: Stefano Piacentini
 ***
 
 ## Useful Links
