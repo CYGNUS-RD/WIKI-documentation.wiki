@@ -69,7 +69,7 @@ Page maintained by: Stefano Piacentini
     - Email: igor.abrittacosta@lnf.infn.it
     - Discord: `igorabritta`
 * Giorgio Dho [Reconstruction, Cloud]
-    - Email: giorgio.dho@gssi.it
+    - Email: giorgio.dho@lnf.infn.it , giorgio.dho@gssi.it
     - Discord: `Giorgio Dho`
     
 <a name="Relevant-IP"></a>
