@@ -9,7 +9,7 @@
     * [Boards in error](#Q1)
     * [MIDAS freezed in a transition](#Q2)
     * [SCS3000 not communicating](#Q3)
-    * [GasController is dead](#Q4)
+    * [Motor stucked in `End stop  is triggered`](#Q4)
 
 ***
 
@@ -32,22 +32,35 @@
 * LIME:
     * [LIME instructions](https://docs.google.com/presentation/d/1QnIPXbN3lE8CSkwTv9asPB7hGwgnsgvMC1CWIcbEF0w/edit?usp=sharing)
     * [Shift booking](https://docs.google.com/spreadsheets/d/19SNxoH9F_K1jEaDCTlD8WVaUIhdHYTB7vu7Tv3ypAco/edit?usp=sharing)
+    
+* RUN5 "good" run list:
+    * [Last update: 13/06/2024](https://drive.google.com/file/d/1U5Q4Z9maIgLoIKAN8LNhshazK_eaMaKF/view?usp=share_link)
+    * The above `.csv` file contains, for each RUN5 run, a flag which is equal to `1` if the run can be considered as "good" for the analysis, and it is equal to `0` if:
+        * the run is a pedestal
+        * the run is a calibration run
+        * the run has parameters (humidity and pressure) outside the good-operation range
 
 ## Experts Contacts
 <a name="Expert-Contacts"></a>
 
 * Stefano Piacentini [DAQ]
     - Email: stefano.piacentini@uniroma1.it
-    - Discord: stefano.piacentini
+    - Discord: `stefano.piacentini`
 * Davide Pinci [DAQ, HV]
     - Email: davide.pinci@roma1.infn.it
-    - Discord: davide.pinci
+    - Discord: `davide.pinci`
 * Francesco Renga [Gas System, DAQ] 
     - Email: francesco.renga@roma1.infn.it
-    - Discord: renga.f
-* Giovanni Mazzitelli [Reconstruction]
+    - Discord: `renga.f`
+* Giovanni Mazzitelli [Reconstruction, Cloud]
     - Email: giovanni.mazzitelli@lnf.infn.it
-    - Discord: giovanni.mazzitelli
+    - Discord: `giovanni.mazzitelli`
+* Igor Abritta Costa [Reconstruction, Cloud]
+    - Email: igor.abrittacosta@lnf.infn.it
+    - Discord: `igorabritta`
+* Giorgio Dho [Reconstruction, Cloud]
+    - Email: giorgio.dho@gssi.it
+    - Discord: `Giorgio Dho`
     
 ## IP addresses of relevant machines
 <a name="Relevant-IP"></a>
@@ -128,22 +141,21 @@ Following the order:
 3. If the communication is restored within 1h, write on the Discord `#shifters` channel "<< SCS communication restored now. >>"
 4. If the communication is not restored within 1h, call the Gas System expert on shift.
 
-### Q4. GasController is dead:
+### Q4. Motor stucked in `End stop  is triggered`:
 <a name="Q4"></a>
 
 **Syntoms**
 
-* GasController Alarm in MIDAS
+* Motor current position is "parking"
+* When moved to `rN` position, the warning `End stop  is triggered` is printed on screen.
+* After three re-tries of `rN` command, the motor is still in this condition.
 
 **Fixing Procedure**
 
 Following the order:
 
-1. Access the DAQ machine via ssh.
-2. `screen -r gasController`
-3. Check if the process is running or not. If it's not running, run `python3 /home/standard/daq/online/dev/gasController.py >>  /home/standard/daq/online/log/GC_20230502.log  2>&1`. If otherwise it is still running, call the DAQ expert on shift.
-4. To exit the screen shell, type `CTRL+a` followed by `d`
-5. Write on the Discord `#shifters` channel "<< GasController crashed. Restarted now. >>"
-
-
-**WORK IN PROGRESS**
+1. Close the Arduino IDE
+2. Re-open the Arduino IDE 
+3. Execute the `v` command to re-activate verbose mode
+4. Try to execute `rN` command up to three times.
+5. If the procedure is not successfull, call the DAQ expert on shift.
