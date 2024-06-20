@@ -63,7 +63,7 @@ Page maintained by: Stefano Piacentini
     
 <a name="Useful-Links-RUN5"></a>
 * RUN5 "good" run list:
-    * [Last update: 13/06/2024](https://s3.cloud.infn.it/v1/AUTH_2ebf769785574195bde2ff418deac08a/cygno-analysis/Operation/LIME/RUN5_goodruns.csv)
+    * [Last update: 20/06/2024](https://s3.cloud.infn.it/v1/AUTH_2ebf769785574195bde2ff418deac08a/cygno-analysis/Operation/LIME/RUN5_goodruns.csv)
     * Position on the cloud: `cygno-analysis/Operation/LIME/RUN5_goodruns.csv`
     * The above `.csv` file contains, for each RUN5 run, a flag which is equal to `1` if the run can be considered as "good" for the analysis, and it is equal to `0` if:
         * the run is a pedestal
