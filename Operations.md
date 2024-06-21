@@ -45,7 +45,7 @@ Page maintained by: Stefano Piacentini
     <a name="Useful-Links-LIME-instructions"></a>
     * [LIME instructions](https://docs.google.com/presentation/d/1QnIPXbN3lE8CSkwTv9asPB7hGwgnsgvMC1CWIcbEF0w/edit?usp=sharing)
     <a name="Useful-Links-LIME-shifters"></a>
-    * [Shift booking](https://docs.google.com/spreadsheets/d/19SNxoH9F_K1jEaDCTlD8WVaUIhdHYTB7vu7Tv3ypAco/edit?usp=sharing)
+    * [Shift booking](https://docs.google.com/spreadsheets/d/1UJraIy2IcLaS0REGNV2ex3bZGZZBqPHkW7gYBxNnwO8/edit?usp=sharing)
     <a name="Useful-Links-LIME-steppermotor"></a>
     * Stepper motor positions:
 
