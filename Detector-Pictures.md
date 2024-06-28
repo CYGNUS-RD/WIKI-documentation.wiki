@@ -21,6 +21,7 @@
 [fig19]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/GIN/GINFC2.1.jpg 
 [fig20]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/GIN/GINFC2.jpg 
 [fig21]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/GIN/GINFC1.1.jpg 
+[fig22]: https://github.com/user-attachments/files/16030071/phases.pdf
 
 | *Figure* | *caption and notes* |
 | -------- | ------------------- |
@@ -39,6 +40,7 @@
 | [![][fig19]][fig19] | GIN | 
 | [![][fig20]][fig20] | GIN |
 | [![][fig21]][fig21] | GIN |  
+| [![][fig22]][fig22] | CYGNO phases |
 |||
 || &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; |
 
