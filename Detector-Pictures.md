@@ -21,7 +21,7 @@
 [fig19]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/GIN/GINFC2.1.jpg 
 [fig20]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/GIN/GINFC2.jpg 
 [fig21]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/GIN/GINFC1.1.jpg 
-[fig22]: https://github.com/user-attachments/files/16030071/phases.pdf
+[fig22]: https://github.com/CYGNUS-RD/WIKI-documentation/blob/main/phases.pdf
 
 | *Figure* | *caption and notes* |
 | -------- | ------------------- |
