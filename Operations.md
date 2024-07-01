@@ -9,6 +9,7 @@
         * [LIME instructions](#Useful-Links-LIME-instructions)
         * [Shift booking](#Useful-Links-LIME-shifters)
         * [Stepper motor positions](#Useful-Links-LIME-steppermotor)
+        * [MIDAS Equipments](#Useful-Links-LIME-equips)
     * [RUN5 "good" run list](#Useful-Links-RUN5)
   * [Experts Contacts](#Expert-Contacts)
   * [Relevant IP addresses](#Relevant-IP)
@@ -60,7 +61,23 @@ Page maintained by: Stefano Piacentini
 | 4 | 24.5 | 442 | 35.1 |
 | 9 | 28.5 | 502 | 39.8 |
 | 5 | 32.5 | 591 | 46.9 |
-    
+
+* LIME: MIDAS Equipments:
+<a name="Useful-Links-LIME-equips">
+
+
+| `event_id` | Equipment name |
+| :-------: | :--------: |
+| 1 | Trigger |
+| 2 | `None` |
+| 3 | HV |
+| 4 | CATHODE |
+| 5 | Environment |
+| 6 | Gas System |
+| 7 | Camera Status |
+| 8 | Trigger Module |
+| 9 | Source Motor |
+
 <a name="Useful-Links-RUN5"></a>
 * RUN5 "good" run list:
     * [Last update: 20/06/2024](https://s3.cloud.infn.it/v1/AUTH_2ebf769785574195bde2ff418deac08a/cygno-analysis/Operation/LIME/RUN5_goodruns.csv)
