@@ -199,6 +199,7 @@ Following the order:
 
 Following the order:
 
+0. Stop the sequence by "Stop immediately".
 1. Stop the `scfe` process via the MIDAS Programs page
 2. On the terminal, in the DAQ machine, type `screen /dev/ttyACM0 9600`
 3. Execute the `v` command to re-activate verbose mode
