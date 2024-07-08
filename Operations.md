@@ -17,7 +17,7 @@
     * [Boards in error](#Q1)
     * [MIDAS freezed in a transition](#Q2)
     * [SCS3000 not communicating](#Q3)
-    * [Motor stucked in `End stop  is triggered`](#Q4)
+    * [Stepper Motor stuck](#Q4)
 
 
 Page maintained by: Stefano Piacentini
@@ -189,20 +189,23 @@ Following the order:
 4. If the communication is not restored within 1h, call the Gas System expert on shift.
 
 <a name="Q4"></a>
-### Q4. Motor stucked in `End stop  is triggered`:
+### Q4. Stepper Motor is stuck:
 
 **Syntoms**
 
-* Motor current position is "parking"
-* When moved to `rN` position, the warning `End stop  is triggered` is printed on screen.
-* After three re-tries of `rN` command, the motor is still in this condition.
+* Within MIDAS, the motor current position is "Nan" since more than 1 minute
 
 **Fixing Procedure**
 
 Following the order:
 
-1. Close the Arduino IDE
-2. Re-open the Arduino IDE 
+1. Stop the `scfe` process via the MIDAS Programs page
+2. On the terminal, in the DAQ machine, type `screen /dev/ttyACM0 9600`
 3. Execute the `v` command to re-activate verbose mode
-4. Try to execute `rN` command up to three times.
-5. If the procedure is not successfull, call the DAQ expert on shift.
+4. Try to execute `r1` command: \
+    4.1 if a `End  stop is triggered` warning is shown, repeat the `r1` command (it could be needed to repeat the command more than 2 times) \
+    4.2 if nothing is printed on screen, execute the `a` command: if the printed position is 60, go to point 5. Otherwise: call the DAQ expert on shift
+5. Execute the `c` command to bring the stepper motor back to the parking position.
+6. Execute the `v` command to de-activate verbose mode.
+7. Press `ctrl+a` followed by `k` to kill the `screen`. Type `y` to confirm.
+8. Restart the `scfe` process via the MIDAS Programs page.
