@@ -140,4 +140,4 @@ Where N is the number of cubic meters or kilograms of gas.
 
 ## Author list
 - For RL: <https://docs.google.com/spreadsheets/d/1eEDZST-gUF1IELlRzGcLxuxVkPNnKTLbI-eTdULwKU0/edit?pli=1&gid=0#gid=0>
-- 
+- For presentations/papers: a tool is available <https://github.com/CYGNUS-RD/WIKI-documentation/tree/main/AuthorList> to generate the Author list in LaTex format
