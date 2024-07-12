@@ -1,1 +1,0 @@
-[Author LIst 2021](https://github.com/JMac-Cygno/PubComm/blob/main/Author%20List%202021:02.docx)
