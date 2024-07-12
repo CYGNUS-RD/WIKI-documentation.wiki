@@ -139,4 +139,5 @@ Where N is the number of cubic meters or kilograms of gas.
 > “This work is (partially) supported by ICSC – Centro Nazionale di Ricerca in High Performance Computing, Big Data and Quantum Computing, funded by European Union – NextGenerationEU.”
 
 ## Author list
-https://github.com/CYGNO-publications/airtable/blob/master/data/authorlist.csv
+- For RL: <https://docs.google.com/spreadsheets/d/1eEDZST-gUF1IELlRzGcLxuxVkPNnKTLbI-eTdULwKU0/edit?pli=1&gid=0#gid=0>
+- 
