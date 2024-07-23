@@ -30,7 +30,10 @@ Every six months (March-September), each RL propose an update to the Authors Lis
  
 Each Author must have a >=20% FTE in CYGNO or INITIUM.
 Undergraduate students can sign the papers which contain results from the students' thesis.
-Newcomers PhD students can sign papers after one year since the beginning of PhD course.
+
+For new Cygno members (permanent staff, postdocs, PhD students), a period of six months must pass after joining the Collaboration before they become an author. After leaving the Collaboration, one remains an author for an additional six months.
+
+For a given paper, the author's list is defined at the time of first circulation within the collaboration. Authors must be active at this moment, regardless of how long it takes for the paper to be reviewed within the collaboration and by the journal.
 
 ## Paper Submission Procedure
 
