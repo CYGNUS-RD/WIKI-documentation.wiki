@@ -3,7 +3,8 @@ Page maintained by: Davide Pinci
 
 ***
 ## Instructions to correct groups of reco files 
-Please refer to the detailed instruction](https://github.com/piacent/merge-recofile) prepared by Stefano on how to hadd groups of recofiles and correct for map-corrections
+
+Please refer to the detailed [instructions](https://github.com/piacent/merge-recofile) prepared by Stefano on how to hadd groups of reco files and correct for map-corrections
 <!--
 ## XY Correction Map
 From the study of the response of not-collimated 55Fe source spots (runs 34908-35169) a post-reco correction map was obtained to equalise the response of LIME. You can download the [rootfile](https://cernbox.cern.ch/index.php/s/gmNo0Wjky82Aosz) and use the **hman** histogram to correct the value of sc_integral by using (Root-like instructions)
