@@ -1,5 +1,3 @@
-# Analysis 
-Page maintained by: Davide Pinci
 
 ***
 ## Instructions to correct groups of reco files 
