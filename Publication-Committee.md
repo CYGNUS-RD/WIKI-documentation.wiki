@@ -20,7 +20,7 @@
 **Composition:** The Authorship and Conference Committee, PubComm, (PC) is formed by four members plus two members ex-officio.
 New members are elected by the Responsabili Locali (RL) and remain in charge for two years. Each member can stay in the committee for four years maximum. The chair is nominated by the committee members. 
 
-**Current members:** Fabrizio Petrucci (since Sept 2021), Andrea Messina (since March 2022, chair as of Apr 2024), Giorgio Dho (since Jan 2023), C. Monteiro (since Sept. 2023), D. Fiorina (since March 2024)
+**Current members:** Fabrizio Petrucci (since Sept 2021), Andrea Messina (since March 2022, chair as of Apr 2024, renewed Jen 2026), Giorgio Dho (since Jan 2023, renewed Jan 2026), C. Monteiro (since Sept. 2023, renewed Jan 2026), D. Fiorina (since March 2024, renewed Jan 2026)
 Ex-officio as Spokepersons : Elisabetta Baracchini, Davide Pinci
 
 ## Authorship
@@ -28,8 +28,11 @@ Ex-officio as Spokepersons : Elisabetta Baracchini, Davide Pinci
  
 Every six months (March-September), each RL propose an update to the Authors List local members. Author List is then approved by the Responsabile Nazionale (RN) and all RL.
  
-Each Author must have a >=20% FTE in CYGNO or INITIUM.
-Undergraduate students can sign the papers which contain results from the students' thesis.
+Each INFN author must be present in the INFN books as a member of CYGNO or INITIUM.
+Undergraduate students may sign papers that include results from their thesis work.
+Temporary collaborators, such as theoreticians, may sign papers to which they have directly contributed.
+
+It is the responsibility of the local coordinator to complete the authorship table, in particular by indicating the contract start and end dates and the expected end date of the authorship.
 
 For new Cygno members (permanent staff, postdocs, PhD students), a period of six months must pass after joining the Collaboration before they become an author. After leaving the Collaboration, one remains an author for an additional six months.
 
