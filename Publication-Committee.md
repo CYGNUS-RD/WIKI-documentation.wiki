@@ -20,7 +20,7 @@
 **Composition:** The Authorship and Conference Committee, PubComm, (PC) is formed by four members plus two members ex-officio.
 New members are elected by the Responsabili Locali (RL) and remain in charge for two years. Each member can stay in the committee for four years maximum. The chair is nominated by the committee members. 
 
-**Current members:** Fabrizio Petrucci (since Sept 2021), Andrea Messina (since March 2022, chair as of Apr 2024), Giorgio Dho (since Jan 2023), C. Menteiro (since Sept. 2023), D. Fiorina (since March 2024)
+**Current members:** Fabrizio Petrucci (since Sept 2021), Andrea Messina (since March 2022, chair as of Apr 2024), Giorgio Dho (since Jan 2023), C. Monteiro (since Sept. 2023), D. Fiorina (since March 2024)
 Ex-officio as Spokepersons : Elisabetta Baracchini, Davide Pinci
 
 ## Authorship
