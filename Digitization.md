@@ -10,4 +10,4 @@
 ***
 
 ## Meetings
-The `CYGNO simulation meeting` is usually on Mondays every two weeks at 2:30PM (Europe/Rome)
+The `CYGNO simulation meeting` is usually on Mondays every two weeks at 2:30PM (Europe/Rome). Check CYGNO INFN indico page.
